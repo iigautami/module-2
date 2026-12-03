@@ -1,0 +1,59 @@
+/* Geometry comes directly from module1.css. These are theme/content exceptions. */
+.m2-warm-button { --button-top: #ffc424; --button-bottom: #e49a00; --button-hover-top: #ffd45c; --button-hover-bottom: #f5b11c; --button-pressed-top: #dea100; --button-pressed-bottom: #c47e00; --button-shadow: rgb(178 125 37 / 17%); }
+.m2-warm-button:disabled { color: #776e5c; border-color: rgb(255 255 255 / 18%); background: linear-gradient(#e8e2d5, #d8d0be); box-shadow: 0 4px 9px rgb(95 74 38 / 12%); }
+.m2-warm-button:focus-visible { outline: none; box-shadow: 0 6px 12px var(--button-shadow), 0 0 0 3px #fff9e8, 0 0 0 6px #886323; }
+.m2-activity-page { position: relative; inset: auto; height: 100dvh; min-height: 100dvh; padding: 0; gap: 0; background: #ffea9b; color: #11135d; overflow: visible; }
+.m2-activity-page::after { content: none; }
+.m2-activity-page::before { left: 0; top: 0; right: 0; bottom: 0; width: auto; height: auto; }
+.m2-activity-header { background: #fff9e8; box-shadow: 0 8px 22px rgb(95 74 38 / 18%); }
+.m2-activity-header .module-brand, .m2-activity-header .module-name { color: #11135d; border-color: rgb(149 111 39 / 24%); }
+.m2-activity-header .module-activity-name { color: #936021; }
+.m2-activity-header .module-progress { border-color: #dec78f; background: rgb(255 255 255 / 68%); box-shadow: inset 0 1px 3px rgb(95 74 38 / 14%); }
+.m2-activity-header .progress-dots span { background: #eee1bc; }
+.m2-activity-header .progress-dots .is-complete { background: linear-gradient(145deg, #ffcf53, #e9a718); }
+.m2-activity-content .module-prompt { box-shadow: 0 5px 14px rgb(95 74 38 / 15%); }
+.m2-activity-content { overflow-x: clip; overflow-y: auto; }
+.m2-activity-content .module-prompt > div { min-width: 0; font-weight: 900; }
+/* Ten questions must keep ten dots without pushing the phone title off screen. */
+@media (max-width: 700px) { .m2-activity-header [data-total="10"] .progress-dots { gap: 2px; } .m2-activity-header [data-total="10"] .progress-dots span { width: 9px; height: 9px; } }
+
+.m2-lesson-page { background: #fff8dd url('/module2/NeuroNest_Manners_Design_Assets/Reusable_Assets/Backgrounds/Manners_Background_Landscape.png') center bottom / cover no-repeat; }
+.m2-lesson-frame { border-color: #eadfc4; background: radial-gradient(ellipse at 50% -8%, #fff6d8 0 34%, transparent 34.2%), linear-gradient(#fff2c6, #fffaf0 68%, #f5df9e); color: #11135d; }
+.m2-lesson-controls, .m2-lesson-content, .m2-lesson-nav { display: contents; }
+.m2-lesson-card { padding: 0; border: 0; border-radius: 0; box-shadow: none; background: transparent; margin: 0; min-height: 0; }
+.m2-lesson-image { --m2-image-radius: 3.5vw; aspect-ratio: auto; background: transparent; border: 0; }
+.m2-lesson-copy { height: auto; padding: 4% 7%; }
+.m2-lesson-copy h1 { margin: 0; padding: 0; color: #11135d; font-weight: 900; font-size: clamp(30px, 3.25vw, 55px); line-height: 1.35; white-space: pre-line; }
+.m2-lesson-frame .lesson-success-copy h1 { color: #936021; font-weight: 900; }
+.m2-lesson-frame .lesson-success-copy h1 span { color: #de9c18; }
+
+.m2-result { background: #fff4d0 url('/module2/NeuroNest_Manners_Design_Assets/Reusable_Assets/Backgrounds/Manners_Background_Landscape.png') center bottom / cover no-repeat; }
+.m2-completion-header { background: #fff9e8; box-shadow: 0 8px 22px rgb(95 74 38 / 18%); }
+.m2-completion-header .completion-brand, .m2-completion-header .completion-module { border-color: rgb(149 111 39 / 24%); }
+.m2-completion-header .completion-status { border-color: #dec78f; box-shadow: 0 3px 9px rgb(95 74 38 / 14%); }
+.m2-completion-header .completion-heart, .m2-completion-header .completion-heart::before, .m2-completion-header .completion-heart::after { background: #e4ae3f; }
+.m2-result .completion-panel { box-shadow: 0 12px 34px rgb(95 74 38 / 13%); }
+.m2-result h1, .m2-result h2 { font-weight: 900; }
+.m2-result .completion-actions:has(> button:only-child) { grid-template-columns: 1fr; justify-items: center; }
+.m2-result .completion-actions:has(> button:only-child) > button { max-width: 480px; }
+
+@media (max-aspect-ratio: 6/5) {
+  .m2-activity-page { height: auto; }
+  .m2-activity-content { flex: 0 0 auto; overflow: visible; }
+  .m2-lesson-page, .m2-result { background-image: url('/module2/NeuroNest_Manners_Design_Assets/Reusable_Assets/Backgrounds/Manners_Background_Portrait.png'); }
+  .m2-lesson-image { --m2-image-radius: 24px; }
+  .m2-lesson-copy { padding: clamp(12px, 3vw, 20px); }
+  .m2-lesson-copy h1 { font-size: clamp(22px, 3.5vw, 34px); line-height: 1.35; }
+}
+@media (orientation: landscape) and (max-height: 600px) { .m2-activity-page { height: auto; } .m2-activity-content { flex: 0 0 auto; overflow: visible; } .m2-fill-illustration { height: 240px; flex: none; } }
+
+.m2-word::after { border-color: #eadfc4; }
+.m2-word.is-selected { border-color: #d2ab5e; }
+/* The reference leaves unstyled text at normal weight; counters inherit it. */
+body { font-weight: 400; }
+.m2-word:hover:not(:disabled) { box-shadow: var(--m2-card-shadow); }
+.m2-overview .game-button:focus-visible { outline: none; box-shadow: 0 6px 12px var(--button-shadow), 0 0 0 3px #fff9e8, 0 0 0 6px #886323; }
+
+/* Match the reference activity-card corner breakpoint for scenes and drop fields. */
+.m2-answer-slot { border-radius: 36px; }
+@media (max-width: 1180px) { .m2-fill-illustration, .m2-yesno-scene { --m2-image-radius: 24px; } .m2-answer-slot { border-radius: 24px; } }

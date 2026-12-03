@@ -1,0 +1,37 @@
+{
+  "name": "neuronest-module-2",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "format": "oxfmt",
+    "check": "node --check src/content.js && node --check vite.config.js",
+    "test": "node tools/run-checks.cjs",
+    "test:parity": "node tools/verify-parity.cjs",
+    "test:cards": "node tools/verify-card-layout.cjs",
+    "reference:capture": "node tools/capture-module1-reference.cjs",
+    "verify": "node tools/run-checks.cjs --full",
+    "setup:tests": "playwright install chromium",
+    "test:assets": "node tools/verify-assets.cjs",
+    "reference:cards": "node tools/capture-module1-cards.cjs"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.0.0",
+    "tailwindcss": "^4.0.0",
+    "@tailwindcss/vite": "^4.0.0",
+    "oxfmt": "^0.2.0",
+    "vite": "^8.0.5",
+    "playwright": "1.62.1"
+  },
+  "packageManager": "pnpm@11.25.0",
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}

@@ -1,0 +1,25 @@
+/* Module 1's overview card geometry, including its reserved Start-button row.
+   Its original inline declarations live here; the shared classes own the
+   responsive card height and portrait layout in module1.css. */
+.m2-overview-card { container-type: normal; }
+.m2-overview-card-rim { display: flex; width: 100%; height: 100%; padding: 1.25%; flex-direction: column; border-radius: 5.1%; background: linear-gradient(180deg, #ffb020, #f57c00); box-shadow: 0 12px 24px rgb(99 55 0 / 14%); box-sizing: border-box; overflow: hidden; }
+.m2-overview-card-body { position: relative; display: flex; min-height: 0; padding: 1.9% 3.8% 4.1%; flex: 1; flex-direction: column; border-radius: 4%; background: #fff6e0; box-shadow: inset 0 2px 6px rgb(197 121 32 / 13%); overflow: hidden; }
+.m2-overview-card-stars { display: flex; height: 9.5%; min-height: 28px; flex-shrink: 0; align-items: center; justify-content: center; }
+.m2-overview-card-stars img { width: 30.5%; height: 100%; object-fit: contain; }
+.m2-overview-title { position: relative; display: flex; height: 10.2%; min-height: 40px; margin-top: 1.3%; padding-left: 4.7%; flex-shrink: 0; align-items: stretch; }
+.m2-overview-title h1 { display: flex; padding: 0 4% 0 15%; flex: 1; margin: 0; align-items: center; justify-content: center; border: 2px solid #ffe993; border-radius: 999px; background: linear-gradient(#ffd84d, #ffb300); box-shadow: 0 3px 4px rgb(106 57 0 / 17%); }
+.m2-overview-title h1 span { color: #12275e; font-family: "Nunito", sans-serif; font-size: clamp(18px, 2.8cqw, 40px); font-weight: 900; line-height: 1.1; text-align: center; white-space: nowrap; }
+.m2-overview-title.is-lesson h1 { flex: 0 0 60%; padding: 0 3.5% 0 8%; margin: 0 auto; }
+.m2-overview-title.is-lesson h1 span { width: 180px; padding: 0; }
+.m2-overview-title-badge { position: absolute; z-index: 1; left: 0; top: 50%; width: 13.5%; height: auto; aspect-ratio: 1; transform: translateY(-50%); }
+.m2-overview-illustration { --m2-image-radius: 3.8%; min-height: 0; width: 100%; margin-top: 1.9%; flex: 1 1 0px; height: 0; border-radius: 3.8%; }
+.m2-overview-illustration > img { display: block; width: 100%; height: 100%; max-height: none; object-fit: cover; object-position: center; border-radius: inherit; }
+.m2-overview-description { display: flex; height: auto; margin-top: 1.9%; padding: 1.9% 2% 1.9% 2.7%; flex-shrink: 0; align-items: center; gap: 2%; border: 2px solid #a9d4f5; border-radius: 24px; background: #d9eefc; overflow: hidden; box-sizing: border-box; }
+.m2-overview-description p { flex: 1; margin: 0; color: #12275e; font-family: "Nunito", sans-serif; font-size: clamp(12px, 1.1cqw, 16px); font-weight: 700; line-height: 1.5; }
+.m2-overview-card-speaker { font-size: 16px; }
+.m2-overview-button-space { display: flex; height: 10.2%; margin-top: 2.5%; padding-bottom: .7%; flex-shrink: 0; box-sizing: border-box; }
+.m2-overview-close .game-button__icon { width: 58%; height: 58%; stroke-width: 7.5; }
+.m2-overview-start { font-family: "Nunito", sans-serif; }
+@media (max-aspect-ratio: 6/5) {
+  .m2-overview-description { border-radius: 18px; }
+}

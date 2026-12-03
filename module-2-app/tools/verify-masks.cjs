@@ -1,0 +1,8 @@
+const assert=require('node:assert/strict');
+const { launchBrowser, baseURL } = require('./browser.cjs');
+(async()=>{
+const [lessonsModule,framesModule]=await Promise.all([import('../src/lessonsData.js'),import('../src/lessonImageFramesData.js')]);
+const lessons=lessonsModule.default,frames=framesModule.default;
+
+const b=await launchBrowser();try{const p=await b.newPage();await p.addInitScript(()=>localStorage.setItem('neuronest-manners-v1',JSON.stringify({sections:['Classroom','Social'],stars:{fill:0,sort:0,yesno:0}})));let checked=0;
+for(const[width,height]of[[1440,900],[1024,768],[390,844],[320,568]]){await p.setViewportSize({width,height});await p.goto(baseURL);await p.getByRole('button',{name:'Open Manners lessons'}).click();await p.getByRole('button',{name:'Let us Learn'}).click();for(const section of ['Classroom','Social']){await p.getByRole('button',{name:`${section} Manners Completed · Read again`}).click();const pages=lessons.filter(l=>l.section===section);for(let i=0;i<19;i++){if(pages[i].clip){const svg=p.locator('.m2-slide-art');assert.equal(await svg.getAttribute('viewBox'),frames[pages[i].id].viewBox.join(' '));assert.equal(await svg.getAttribute('preserveAspectRatio'),'xMidYMid meet');assert.ok(await svg.locator('image').getAttribute('clip-path'));assert.equal(await svg.locator('image').getAttribute('href'),pages[i].image);checked++}if(i<18)await p.getByRole('button',{name:'Next',exact:true}).click()}await p.getByRole('button',{name:'Back to module home'}).click();}}console.log(`PASS: all six padded illustrations use their normalized native-coordinate viewports and masks at four screen sizes (${checked} checks).`);}finally{await b.close()}})().catch(e=>{console.error(e);process.exitCode=1});

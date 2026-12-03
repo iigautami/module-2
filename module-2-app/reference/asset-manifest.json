@@ -1,0 +1,736 @@
+{
+  "files": {
+    "public/assets/01-clouds-wide.png": {
+      "size": 362365,
+      "sha256": "31164c953380113270a89cb8916ed7b1912356e13281744b33b8a5cd646a01f1"
+    },
+    "public/assets/02-distant-landscape-wide.png": {
+      "size": 1088135,
+      "sha256": "ef298fbf4fa3d72fcdb0074a1265c38f8db731505a4cc8d182c287eef6912a6f"
+    },
+    "public/assets/03-ground-trees-wide.png": {
+      "size": 2210065,
+      "sha256": "457cba83aa69df01bbedb001e162ff6db6db8050ffe90b353658e1a996bd783a"
+    },
+    "public/assets/031e1.svg": {
+      "size": 318,
+      "sha256": "7c44a080d110f6f405a88485cefb80d75574f6f3ce5b4b1d42fc6462238599fa"
+    },
+    "public/assets/04-foreground-plants-wide.png": {
+      "size": 524274,
+      "sha256": "62589ff32ad8bb8856b60d452b859ada1eb6f94857e61e0e5ee1f4231c5962a7"
+    },
+    "public/assets/938dd.svg": {
+      "size": 303,
+      "sha256": "534eb83148e9058ffe40ab51291cf7809f947eed419768e8d48d104e7797d300"
+    },
+    "public/assets/activity-card-stars-0.png": {
+      "size": 15945,
+      "sha256": "048a646360347c304fce9ddf1214351b6555354119772a6b5b52b19134c858bc"
+    },
+    "public/assets/activity-card-stars-1.png": {
+      "size": 16445,
+      "sha256": "c9fa38a9f35a0aea62c6a57c7fd51dc09ee24d8eca6a78ae43243eb855cdb423"
+    },
+    "public/assets/activity-card-stars-2.png": {
+      "size": 16987,
+      "sha256": "b7fb7b36a0fd5b10a0a9411df0fd99af3056eba4386c865e701bf56459bad935"
+    },
+    "public/assets/activity-card-stars-3.png": {
+      "size": 16150,
+      "sha256": "600568ab028c147e872647f2ac45863a18e30696d034928aa0111b0c8f89b8f6"
+    },
+    "public/assets/activity-check.png": {
+      "size": 6366,
+      "sha256": "2067767ba1f4d5700e4bd65ad1bfcf0e4f1cb51ae66cbaedd65fac454bcfeb4f"
+    },
+    "public/assets/activity-hand.png": {
+      "size": 6113,
+      "sha256": "47c3f52551c4eebb35cd4e70c2d36a10e4730d392360124e03751ce151903f88"
+    },
+    "public/assets/activity-puzzle.png": {
+      "size": 5841,
+      "sha256": "47ce8a382ff4b010c8d1fb3e1b6993b0817615dfecab5d230f1829c50f37adaa"
+    },
+    "public/assets/badge-yesno-check.png": {
+      "size": 1080607,
+      "sha256": "816678c18726a31fc4964b68470f2a9199bace77abe9385960db864ee72f8442"
+    },
+    "public/assets/badge-yesno.png": {
+      "size": 1052497,
+      "sha256": "5fe226e0e83378eccbd5072ba892cefa6a46c05b70366519cd1b767ad052ed16"
+    },
+    "public/assets/building-handoff/badge-hand.png": {
+      "size": 7956,
+      "sha256": "589967cab1a59d451d55f463ad64c13c731c1922c94fd036f9c1172a41e4f504"
+    },
+    "public/assets/building-handoff/badge-puzzle.png": {
+      "size": 7571,
+      "sha256": "b711908b832c7fb9e484349f719ee604bd493a7dcdb9a238d00cf335ff25deab"
+    },
+    "public/assets/building-handoff/badge-tick.png": {
+      "size": 8315,
+      "sha256": "7c5d50429906a5facc7f3055bb5f4022f42cb09326b443a1b22642e78ebf923f"
+    },
+    "public/assets/building-handoff/building.png": {
+      "size": 57081,
+      "sha256": "8c780f750106f05540f25fd0d432f5d12b40a4e9c2246282980325669520e4f3"
+    },
+    "public/assets/building-handoff/door-hover.png": {
+      "size": 85941,
+      "sha256": "a4c2fa417bd47e10577d2567372fe3dfdcf83cf9c7d27929e857af001bb1c9c5"
+    },
+    "public/assets/building-handoff/door-normal.png": {
+      "size": 56191,
+      "sha256": "b33a1e9565704f65379af607490b4b34b25e26ff292332ed59cfb11d0068883f"
+    },
+    "public/assets/building-handoff/door-selected.png": {
+      "size": 89555,
+      "sha256": "94226ed88cba0befc298dc2e237de5a3c6d392ab23541bdd7fa1741d49e505d2"
+    },
+    "public/assets/building-handoff/figma-reference.png": {
+      "size": 314801,
+      "sha256": "77dd723b3a110593013f488f9301e63f5fd6aaa6e57f58577f6db7d8e7cef9c2"
+    },
+    "public/assets/building-handoff/source-layout.json": {
+      "size": 1934128,
+      "sha256": "b7ead7f9c3cd90b47ce6e3587ffd5a3a9ffd452ca797db06b7a246c848c8b252"
+    },
+    "public/assets/building-handoff/stars-0.png": {
+      "size": 4013,
+      "sha256": "91e67fee31c175c4927bbbca54fb2c406f1731051939d975596d476dcc4bed21"
+    },
+    "public/assets/building-handoff/stars-1.png": {
+      "size": 7343,
+      "sha256": "062cdb0c9d9accf90dbd2c26c8277f356dbb2872855704dd981cd88943d0e896"
+    },
+    "public/assets/building-handoff/stars-2.png": {
+      "size": 7318,
+      "sha256": "f6ba1eabbdce1274ecfee1e48a55a2fd8eee8a83f9244d2375ce319fc9c15143"
+    },
+    "public/assets/building-handoff/stars-3.png": {
+      "size": 3974,
+      "sha256": "bad3555296d9f61522a06b02202f15a6bcab8cccce2e91710780a0ba63691e78"
+    },
+    "public/assets/building-handoff/window-blue-default.png": {
+      "size": 44852,
+      "sha256": "cc12b60887b25461c0873b36f45ad17712e31f7e190b35101567fa0236e73074"
+    },
+    "public/assets/building-handoff/window-blue-hover.png": {
+      "size": 61526,
+      "sha256": "0112f2064d335c3c6335d84e7e3f5f3cd6b73d78e7dcb978a900b4b9c32f0fac"
+    },
+    "public/assets/building-handoff/window-blue-selected.png": {
+      "size": 66132,
+      "sha256": "1dc22add8300abf47af789e193084422ce3741f9c2599bff66da80a19f420d50"
+    },
+    "public/assets/building-handoff/window-gold-default.png": {
+      "size": 47041,
+      "sha256": "2edc13e32d758d14b58d0a4430e06f7927e05e88e1f63fd197d033f2d8575fd1"
+    },
+    "public/assets/building-handoff/window-gold-hover.png": {
+      "size": 62359,
+      "sha256": "f59c65f24e368e108ce3355a82cb9249fb94b969d809064f9fa7e4b6e0163c06"
+    },
+    "public/assets/building-handoff/window-gold-selected.png": {
+      "size": 71022,
+      "sha256": "c2744202457a48796c0edd3c04ea8da7a947ab6b65a10bcd6e1cc83a2d95289b"
+    },
+    "public/assets/building-handoff/window-locked.png": {
+      "size": 46589,
+      "sha256": "e7a62ae382f6e44b74ea6c88147e68a28ee5d1812003b84a5193e12fe16182d8"
+    },
+    "public/assets/building_layer.png": {
+      "size": 114232,
+      "sha256": "2eb8fdf5ad8b3902d1ce76eb9985006e7b3e71077690787eccedabfc1fd67c46"
+    },
+    "public/assets/car.png": {
+      "size": 98009,
+      "sha256": "8e35f8c5aa9674681b72f4fc126b0ea02e4f9a9d13c8f02f0fd3186de7aa66e9"
+    },
+    "public/assets/close.png": {
+      "size": 5989,
+      "sha256": "e2e096bd1aeb85b8607ae0de34e90d3c4c26914d0589001e60bc583700dbe19b"
+    },
+    "public/assets/clouds.png": {
+      "size": 208587,
+      "sha256": "e457f04a66f9f26e1925dcc809f6e0ca200cb7c644baf7c1387fd8d9ac681729"
+    },
+    "public/assets/completion-stars-1.png": {
+      "size": 881981,
+      "sha256": "9597fb08ea75d72cf3f7fbf7b5546cdaecf76af627375e308aa062a1233fa389"
+    },
+    "public/assets/completion-stars-2.png": {
+      "size": 890459,
+      "sha256": "553ebe128bee0e4e58d1ed6f606b77bf6b211502d65419a007cd608b85266a9a"
+    },
+    "public/assets/completion-stars-3.png": {
+      "size": 862340,
+      "sha256": "d6f8eda5ccf1877d6a70f19500062c6b9f37038dc8efeb72356d59a888b90db5"
+    },
+    "public/assets/distant-landscape.png": {
+      "size": 503745,
+      "sha256": "2ea2a5ccff31a7259502f4870c3cc78aca2b48c38d00462a3d9b4b8f1d930bfd"
+    },
+    "public/assets/door.png": {
+      "size": 712418,
+      "sha256": "e9e399e0e60bcb508014615f92d89fd8ba6b3590936d25490c6bfdc3f0166491"
+    },
+    "public/assets/drag-drop-activity.png": {
+      "size": 274324,
+      "sha256": "629289a26b391404d823ff7c02ff62dcdb23e0ef31082dfb1301d2178ae5610b"
+    },
+    "public/assets/foreground-plants.png": {
+      "size": 181291,
+      "sha256": "9156044d3e93af80f036cd8b02119f42b07d929e07cb26c0f4216ec48d9a91fe"
+    },
+    "public/assets/ground-trees-fence.png": {
+      "size": 950628,
+      "sha256": "b981f6c658d8848a57633fe3b0c8e2c2e4d82617d9b6b4139460553ac2a1a6ca"
+    },
+    "public/assets/lesson-success-star.png": {
+      "size": 452860,
+      "sha256": "7c923479320a2ca3a1052ff121317c5022d4d4a7f41081c8fb87d3cd42832c80"
+    },
+    "public/assets/lesson-success.png": {
+      "size": 899142,
+      "sha256": "d8fa3014b328d23ee51fb71e1be3443ff12c26f6bb047f345e37b12c4f732a20"
+    },
+    "public/assets/manners-building.svg": {
+      "size": 51370,
+      "sha256": "2d5208a44ac7eeb5f1685cb8e145acb138669a17e0c2213d067239f77280e8ab"
+    },
+    "public/assets/mascot-fill-card.png": {
+      "size": 262140,
+      "sha256": "ddd09965acd2e603004cb8b6286e5cdeda4dde7e1ef725846d1c7f60e0b55338"
+    },
+    "public/assets/mascot-lesson-card.png": {
+      "size": 283524,
+      "sha256": "1cbb019671f9b3c8718d48b33b873140f08ea1a976fab93b66474b741af393f5"
+    },
+    "public/assets/mascot-sort-card.png": {
+      "size": 268103,
+      "sha256": "08dd1b2ff694e062e21d0eeb320f967a483c06032dba52422be7e617e1854f26"
+    },
+    "public/assets/mascot-yesno-card.png": {
+      "size": 278210,
+      "sha256": "c959d2d7d471bbad79f8458984e637d1fc27dec48cba3a8661353697cd2f46ab"
+    },
+    "public/assets/puzzles-activity.png": {
+      "size": 305345,
+      "sha256": "bffe2e83dfe473c07d190e1a4c7fb0349802f1d0758498104cfa9a0411467f35"
+    },
+    "public/assets/reference.png": {
+      "size": 1372575,
+      "sha256": "3ac26c93cf7a867d5dcf288d40942f53b6f4e441eba500ec676372b6a0b39d1d"
+    },
+    "public/assets/speaker.png": {
+      "size": 4661,
+      "sha256": "c510ab781a07ae535743491fdc8070377aed35a7913d693e64228049ed37da35"
+    },
+    "public/assets/stars-0.png": {
+      "size": 15945,
+      "sha256": "048a646360347c304fce9ddf1214351b6555354119772a6b5b52b19134c858bc"
+    },
+    "public/assets/stars-1.png": {
+      "size": 16445,
+      "sha256": "c9fa38a9f35a0aea62c6a57c7fd51dc09ee24d8eca6a78ae43243eb855cdb423"
+    },
+    "public/assets/stars-2.png": {
+      "size": 16987,
+      "sha256": "b7fb7b36a0fd5b10a0a9411df0fd99af3056eba4386c865e701bf56459bad935"
+    },
+    "public/assets/stars-3.png": {
+      "size": 16150,
+      "sha256": "600568ab028c147e872647f2ac45863a18e30696d034928aa0111b0c8f89b8f6"
+    },
+    "public/assets/tick-correct-activity.png": {
+      "size": 32325,
+      "sha256": "c43d085dc566dd39b9a85bd55d5f6ef99500ceda14a6aebb21917f4ebfc98253"
+    },
+    "public/assets/window-available.png": {
+      "size": 830483,
+      "sha256": "c191a130677ed37a07df444c766badbd4565cad6d8cef1c11c4e3279ab10a79f"
+    },
+    "public/assets/window-completed.png": {
+      "size": 902879,
+      "sha256": "812de978d0f7590f2ec908686cb0193e248fb1c07b5af88935d1dbd2068689af"
+    },
+    "public/assets/window-locked.png": {
+      "size": 904136,
+      "sha256": "a51787b17cf49514240986ac6b5a67c12032f2a717272250ac6fcfffd5d15fb4"
+    },
+    "public/fonts/Nunito-OFL.txt": {
+      "size": 4385,
+      "sha256": "580df76c95a1ec5ab878ceb25bb3d85c6a076804e9c970c8c6972aea775fdf65"
+    },
+    "public/fonts/Nunito-Variable.ttf": {
+      "size": 276932,
+      "sha256": "bb55a5ca5c2042335b3991af27c4d0705d0ef41cac6164ac737fd8f2a1e85207"
+    },
+    "public/module2/NeuroNest_Manners_Design_Assets/Classroom_Manners/Avoiding_Fighting.png": {
+      "size": 2084389,
+      "sha256": "4a0caec2564be2c5e95289a82e08541006ac517d4295976184be28fefe86b7f4"
+    },
+    "public/module2/NeuroNest_Manners_Design_Assets/Classroom_Manners/Avoiding_Hair_Pulling.png": {
+      "size": 2061367,
+      "sha256": "8abcee6c0e7f064b3581de7a1571485826dd6498e6c97b9afbf974050a56cedf"
+    },
+    "public/module2/NeuroNest_Manners_Design_Assets/Classroom_Manners/Avoiding_Hurting_Others.png": {
+      "size": 2114922,
+      "sha256": "a70aeb2e84492962962062824b29c65b79e7d44ef1989dadb910664a44a846cd"
+    },
+    "public/module2/NeuroNest_Manners_Design_Assets/Classroom_Manners/Avoiding_Jumping_in_Class.png": {
+      "size": 2120740,
+      "sha256": "e8dba1343f085cbf295b8ae5afaf9083fd7fe8a4b5e7277b5a787f5bbcc8b56c"
+    },
+    "public/module2/NeuroNest_Manners_Design_Assets/Classroom_Manners/Avoiding_Littering.png": {
+      "size": 2206828,
+      "sha256": "eedc78be504a7c5d6ef1534059e3f2b023dbce15be2bf97f1da6493d29e2c8d2"
+    },
+    "public/module2/NeuroNest_Manners_Design_Assets/Classroom_Manners/Avoiding_Running_in_Class.png": {
+      "size": 2133941,
+      "sha256": "9d0df2ec878049cdd4aff0a8827957852100cd3e0614740f34490f796fcde334"
+    },
+    "public/module2/NeuroNest_Manners_Design_Assets/Classroom_Manners/Avoiding_Shouting_in_Class.png": {
+      "size": 2082423,
+      "sha256": "cbafc017192bb73ce01bf57e4258d4acc6b91ec8614aeaf95a4cc0cefa1e232f"
+    },
+    "public/module2/NeuroNest_Manners_Design_Assets/Classroom_Manners/Covering_My_Nose_and_Mouth_Before_Sneezing.png": {
+      "size": 1883660,
+      "sha256": "e750baa9170e8678aa647e648bea065f994229d944337e69080845d186fbb8ef"
+    },
+    "public/module2/NeuroNest_Manners_Design_Assets/Classroom_Manners/Greeting_Teachers_and_Elders.png": {
+      "size": 2082518,
+      "sha256": "c106ad93b328d7c294a1e14c687de404f75d107c7b2a479eda510245108bc64d"
+    },
+    "public/module2/NeuroNest_Manners_Design_Assets/Classroom_Manners/Keeping_Hands_and_Feet_to_Myself.png": {
+      "size": 1875909,
+      "sha256": "6c90ec3d7dcb616115fb61bf6eb3cc2f0b4ccd55f6c5ab438143ad5f77a1fef1"
+    },
+    "public/module2/NeuroNest_Manners_Design_Assets/Classroom_Manners/Keeping_My_Desk_Clean.png": {
+      "size": 1848662,
+      "sha256": "f212b9c54020df0cce31928986527543cf62b643643175f25d2a1bc516a3bd4c"
+    },
+    "public/module2/NeuroNest_Manners_Design_Assets/Classroom_Manners/Keeping_the_Classroom_Clean.png": {
+      "size": 2387935,
+      "sha256": "5dc5a2a6a83d6a97d4080efaea6219b1c0b9584f7944149c0c817aff9318e213"
+    },
+    "public/module2/NeuroNest_Manners_Design_Assets/Classroom_Manners/Listening_When_Someone_Speaks.png": {
+      "size": 1923302,
+      "sha256": "c7897eeb95b1a3ed9f469e66016def5f5628b8353c3964b4764f132155dc1ccf"
+    },
+    "public/module2/NeuroNest_Manners_Design_Assets/Classroom_Manners/Putting_Waste_in_the_Dustbin.png": {
+      "size": 2399992,
+      "sha256": "fdf93603b41c429ab675611ede06cb4c26cda6b2a05b498e778beede05df7446"
+    },
+    "public/module2/NeuroNest_Manners_Design_Assets/Classroom_Manners/Raising_a_Hand_and_Waiting.png": {
+      "size": 2005667,
+      "sha256": "0bed30926b498ff75917cf1942497052d1e89b245faac996c2a43f5cd9f76a37"
+    },
+    "public/module2/NeuroNest_Manners_Design_Assets/Classroom_Manners/Seeking_Help_When_Upset.png": {
+      "size": 2034230,
+      "sha256": "bcaab091ebb1cd837925d8aa2aa54b0ab50162a94ea49dc71be7d6f50ae4cc00"
+    },
+    "public/module2/NeuroNest_Manners_Design_Assets/Classroom_Manners/Sharing_Classroom_Supplies.png": {
+      "size": 1866053,
+      "sha256": "a9c4bcbd7a340169e0a7c10a1fbc4af5900acc60c7095aac353c4e8cf4ddd32f"
+    },
+    "public/module2/NeuroNest_Manners_Design_Assets/Classroom_Manners/Standing_in_an_Orderly_Queue.png": {
+      "size": 2077033,
+      "sha256": "89b98e812ff6d5a06773c70a8ff3c9b6bd89b9eaa9a9a521b5d7165f2cc9309b"
+    },
+    "public/module2/NeuroNest_Manners_Design_Assets/Classroom_Manners/Staying_in_My_Seat.png": {
+      "size": 2241717,
+      "sha256": "0d4980e7f8a0bc03d9935344274df068830109c77bb73798aaf5672d729658db"
+    },
+    "public/module2/NeuroNest_Manners_Design_Assets/Mockups/Classroom_Manners_Avoid_Landscape.png": {
+      "size": 2413484,
+      "sha256": "2501e0f3b83d50fa49ab8c3b27cd940913cc1e35af353e41ee2935d16dc4e423"
+    },
+    "public/module2/NeuroNest_Manners_Design_Assets/Mockups/Classroom_Manners_Avoid_Portrait.png": {
+      "size": 2433460,
+      "sha256": "5fd245925918e6af9aeaa7b9f4515e72bfb7764ba1699a6d37c730da880302a2"
+    },
+    "public/module2/NeuroNest_Manners_Design_Assets/Mockups/Classroom_Manners_Positive_Landscape.png": {
+      "size": 2470135,
+      "sha256": "3fe1f930abe4e98406cdfd11e7c474aecc8765d510c096b70db0396cc4b66aef"
+    },
+    "public/module2/NeuroNest_Manners_Design_Assets/Mockups/Classroom_Manners_Positive_Portrait.png": {
+      "size": 2431289,
+      "sha256": "0ed550aa741dcee5fa3dbb82c24695b856c71490984b39fc1996238f98be22b1"
+    },
+    "public/module2/NeuroNest_Manners_Design_Assets/Mockups/Social_Manners_Avoid_Landscape.png": {
+      "size": 2589703,
+      "sha256": "4f9e8b7d4c9f1c2eeadecc37c5bf5d5c9bff8bc5e4e86dc86346d4dc9b3c05ac"
+    },
+    "public/module2/NeuroNest_Manners_Design_Assets/Mockups/Social_Manners_Avoid_Portrait.png": {
+      "size": 2605443,
+      "sha256": "6fe28b83bf9e268556540b60134b9405d7339852be6aa06c993da9a58750a8f1"
+    },
+    "public/module2/NeuroNest_Manners_Design_Assets/Mockups/Social_Manners_Positive_Landscape.png": {
+      "size": 2410877,
+      "sha256": "991353efec642bf969fa50835ec6c94047d48a394e67b37ab96bedb7a4caf7e8"
+    },
+    "public/module2/NeuroNest_Manners_Design_Assets/Mockups/Social_Manners_Positive_Portrait.png": {
+      "size": 2424714,
+      "sha256": "c45c3327b54be464f829a8fb941c0119d145ec6b7408b9cb9d42e5b561ed1b6b"
+    },
+    "public/module2/NeuroNest_Manners_Design_Assets/Reusable_Assets/Backgrounds/Manners_Background_Landscape.png": {
+      "size": 2343224,
+      "sha256": "82d34979b523b45a3f3d99f7041a50fa41d95b6e35cef79641148c3cbdfc9113"
+    },
+    "public/module2/NeuroNest_Manners_Design_Assets/Reusable_Assets/Backgrounds/Manners_Background_Portrait.png": {
+      "size": 1809036,
+      "sha256": "0d8d174c80831886017e6fcdd82cd78d6de9a21e997c003c10c46cd77e3a55a5"
+    },
+    "public/module2/NeuroNest_Manners_Design_Assets/Reusable_Assets/Cards/Manners_Avoid_Card_Landscape.png": {
+      "size": 1534863,
+      "sha256": "75cdf3bc383dd65507467a09515c9b0fff88e6119eb238021e1238171598bd97"
+    },
+    "public/module2/NeuroNest_Manners_Design_Assets/Reusable_Assets/Cards/Manners_Avoid_Card_Portrait.png": {
+      "size": 1462340,
+      "sha256": "1f96d8f51db2150c019fa565d224983ffa0116ddaeaf1a7d495be8e2d9da1a33"
+    },
+    "public/module2/NeuroNest_Manners_Design_Assets/Reusable_Assets/Cards/Manners_Positive_Card_Landscape.png": {
+      "size": 1554897,
+      "sha256": "22f41e22bba4ea35c4c0db6909aac2a73469303901f226139df21acc0cdc1c09"
+    },
+    "public/module2/NeuroNest_Manners_Design_Assets/Reusable_Assets/Cards/Manners_Positive_Card_Portrait.png": {
+      "size": 1525449,
+      "sha256": "ed1e7c1473de078b1d298740595c7d3b27ad010949b077e07debffd35e58b6c0"
+    },
+    "public/module2/NeuroNest_Manners_Design_Assets/Reusable_Assets/Decorative_Elements/Cream_Daisy.png": {
+      "size": 955469,
+      "sha256": "96942e14390734040a1402d33cfbc340792f025ccadec73382eb4fe56619416f"
+    },
+    "public/module2/NeuroNest_Manners_Design_Assets/Reusable_Assets/Decorative_Elements/Golden_Bottom_Waves.png": {
+      "size": 710172,
+      "sha256": "4b43c17fecff8d5e2f44ea3445c20e510863425ac4017f88a0c41a9d929b3de0"
+    },
+    "public/module2/NeuroNest_Manners_Design_Assets/Reusable_Assets/Decorative_Elements/Left_Leafy_Flower_Corner.png": {
+      "size": 795299,
+      "sha256": "5fc67eff2b15eeebba7162a439501574ea11c2e79dacf734041809bd54198d3c"
+    },
+    "public/module2/NeuroNest_Manners_Design_Assets/Reusable_Assets/Decorative_Elements/Right_Leafy_Flower_Corner.png": {
+      "size": 799834,
+      "sha256": "bf9fbb1cfb8317b1ed51e65add3f9b8668ea23169873d49ceeac50fc3fa0b39a"
+    },
+    "public/module2/NeuroNest_Manners_Design_Assets/Reusable_Assets/Decorative_Elements/Small_Yellow_Flower.png": {
+      "size": 551590,
+      "sha256": "f038f6f7cd1951104d8cd91761bc337baff1f42ad09c00ec474286eb41fe1422"
+    },
+    "public/module2/NeuroNest_Manners_Design_Assets/Social_Manners/Apologizing_After_a_Mistake.png": {
+      "size": 2065407,
+      "sha256": "6b5471d1760a56e35a7343568ec6a326ed015ca7a79b4f77d9a424bcb7841852"
+    },
+    "public/module2/NeuroNest_Manners_Design_Assets/Social_Manners/Asking_Before_Taking_Others_Things.png": {
+      "size": 2031575,
+      "sha256": "7e5e587383c64e834a91c7d6b8043c88725302a917d2f4f8bb173353db30d2ad"
+    },
+    "public/module2/NeuroNest_Manners_Design_Assets/Social_Manners/Asking_Before_a_Hug.png": {
+      "size": 2491184,
+      "sha256": "8e8f30323972af64fe2ee9bbdaa28f3b0cee4f9ea304f9ac8fb3cbb03ff004f6"
+    },
+    "public/module2/NeuroNest_Manners_Design_Assets/Social_Manners/Asking_Politely_for_Something.png": {
+      "size": 2010640,
+      "sha256": "b28ede51763d099c67ed3e913086bec41f97ebd02c5f4d80a944b15c3dcd5e91"
+    },
+    "public/module2/NeuroNest_Manners_Design_Assets/Social_Manners/Asking_for_Help.png": {
+      "size": 2108125,
+      "sha256": "aa486b3da9feea84db1954821cdad1b69b955808237fdd4c8cde25a2ce03aa26"
+    },
+    "public/module2/NeuroNest_Manners_Design_Assets/Social_Manners/Being_Kind_and_Inclusive.png": {
+      "size": 2309768,
+      "sha256": "a328d2d57796d11a3eb9812ab9833f69ef033543972e446d223bc6932504a34f"
+    },
+    "public/module2/NeuroNest_Manners_Design_Assets/Social_Manners/Including_All_Friends_in_Play.png": {
+      "size": 2725332,
+      "sha256": "6268fc66c174f39d43f6124eeb693aa31f455ce4396d03a43fecab129ec912ea"
+    },
+    "public/module2/NeuroNest_Manners_Design_Assets/Social_Manners/Knocking_Before_Entering.png": {
+      "size": 2159175,
+      "sha256": "5e54b55777880a964e89c6622fd5a6f126bd65d43351531b6dbdf4f2c96a9a8c"
+    },
+    "public/module2/NeuroNest_Manners_Design_Assets/Social_Manners/Listening_to_an_Elder.png": {
+      "size": 2684865,
+      "sha256": "32bc36654a3df5ca648d188fab7064f04e3bdd493a7eb801755e99c908753d53"
+    },
+    "public/module2/NeuroNest_Manners_Design_Assets/Social_Manners/Nodding_While_Listening.png": {
+      "size": 2430912,
+      "sha256": "bdb1f59fb7146eb03b1e0bd212ca228da58bdd62ce060998764abbd1f9df9c02"
+    },
+    "public/module2/NeuroNest_Manners_Design_Assets/Social_Manners/Saying_Excuse_Me_Before_Interrupting.png": {
+      "size": 2241425,
+      "sha256": "f60871aa2f7fa4bce7d1247d7bbad7570b9f1c404a352f969e662ce50fb8b6df"
+    },
+    "public/module2/NeuroNest_Manners_Design_Assets/Social_Manners/Saying_Hello_to_a_Friend.png": {
+      "size": 2484144,
+      "sha256": "bdae76133fc8362aa78e1baf82c205b0a29750aa609a92529de3aa2dc6cd7812"
+    },
+    "public/module2/NeuroNest_Manners_Design_Assets/Social_Manners/Sharing_Toys_with_Friends.png": {
+      "size": 2583474,
+      "sha256": "a55c61272bb30a1e49f6a7563915f8c9b0d9422ca04141674407771f0cc61256"
+    },
+    "public/module2/NeuroNest_Manners_Design_Assets/Social_Manners/Smiling_and_Waving_to_Greet.png": {
+      "size": 2514764,
+      "sha256": "29dae41555df90467aa941bd7e7da1d22ac50e1edeaf52805a8f6bd61b727781"
+    },
+    "public/module2/NeuroNest_Manners_Design_Assets/Social_Manners/Taking_Calming_Deep_Breaths.png": {
+      "size": 2929353,
+      "sha256": "3b100c154fda42a5c25210c28484c3c7f953eff7d41f6541a38d7546321b32c4"
+    },
+    "public/module2/NeuroNest_Manners_Design_Assets/Social_Manners/Thanking_Someone_for_a_Gift.png": {
+      "size": 2059298,
+      "sha256": "b6cb70c5f6052a4a7fd78b84df4c902b82a646e82f3b077ad3177610e301598c"
+    },
+    "public/module2/NeuroNest_Manners_Design_Assets/Social_Manners/Using_My_Indoor_Voice.png": {
+      "size": 2573348,
+      "sha256": "fc518e36ba9fa95f4e05fb783811446ba09e755a2cccb50836435a4dc6547fc4"
+    },
+    "public/module2/NeuroNest_Manners_Design_Assets/Social_Manners/Waiting_for_My_Turn_in_Play.png": {
+      "size": 2589871,
+      "sha256": "4cc0406801435efa99d0e748984be3f732e55ac3365d48b93443ba6b45ee32bb"
+    },
+    "public/module2/NeuroNest_Manners_Design_Assets/Social_Manners/Waving_Goodbye_When_Leaving.png": {
+      "size": 2609005,
+      "sha256": "f7610b8cbf3a96c451a266870d170485c90ee6a7f69681c10e06eab06de5a45b"
+    },
+    "public/module2/manners-building-bare.svg": {
+      "size": 51368,
+      "sha256": "8999a001f2159e256eb0d86743980657a1f164bedc53e3232c778d714f406fac"
+    },
+    "public/module2/module2_activities/activity_reference/fillups_landscape.png": {
+      "size": 1745479,
+      "sha256": "7c909d9a643120e802b1599ea35133095e9821373a1c79bfa096b68f9354583d"
+    },
+    "public/module2/module2_activities/activity_reference/fillups_portrait.png": {
+      "size": 1676479,
+      "sha256": "44eff24c54304cd7002376d7373ba2559027423dd9ccfbf5d34deb55411d1cd6"
+    },
+    "public/module2/module2_activities/activity_reference/sorting_landscape.png": {
+      "size": 1835316,
+      "sha256": "caca046767ab2be09b5c2ea4f270097b02ec297663d4486675d0c0f21c105c6f"
+    },
+    "public/module2/module2_activities/activity_reference/sorting_portrait.png": {
+      "size": 1872882,
+      "sha256": "8c4daffacb00274a75ecc69644530e6db9022c2338eaf8a1737861a24a8b0d86"
+    },
+    "public/module2/module2_activities/activity_reference/yesno_landscape.png": {
+      "size": 1820804,
+      "sha256": "727738f1c229d14b31b8d5a98ee3c77da3ab83b479e13baf20adc26ab1b5c8e3"
+    },
+    "public/module2/module2_activities/activity_reference/yesno_portrait.png": {
+      "size": 1791886,
+      "sha256": "55034f215edc378a34adb08b966782a039e8a068fc505357e523e1060380da6f"
+    },
+    "public/module2/module2_activities/background elements for activities/cloudssun.png": {
+      "size": 343987,
+      "sha256": "708f69f855621ecaaa12f5214effaba68c7d1591619a769faf03e68b7ef8db16"
+    },
+    "public/module2/module2_activities/background elements for activities/foliage.png": {
+      "size": 145232,
+      "sha256": "0b538a05a18cbe4a9e1733f0b1638dc650029ce6cc9a2cbe7b399fd1f86aa69a"
+    },
+    "public/module2/module2_activities/background elements for activities/iPad Pro 12.9_ - 13.png": {
+      "size": 8544,
+      "sha256": "c1a6e19fd9fe2c7cf42ba5f7e71100d5ede614b176bc0d6bacbde5c83bc66c6a"
+    },
+    "public/module2/module2_activities/background elements for activities/leftbush.png": {
+      "size": 145389,
+      "sha256": "e5d46e5b6b22df5ba7f92b9bebc0ff74aa9a09e8c70f20a5cd472001f53a14b5"
+    },
+    "public/module2/module2_activities/background elements for activities/planter.png": {
+      "size": 100052,
+      "sha256": "4468eb2a40b9f5330d2b81759a036f256d3727df4de833ecce40d8eae3241efd"
+    },
+    "public/module2/module2_activities/background elements for activities/rightbush.png": {
+      "size": 142433,
+      "sha256": "26cc238b4c1c433edabfa522d5016cf4cb18c8d2233b1f496554b333b289aaec"
+    },
+    "public/module2/module2_activities/background elements for activities/stars.png": {
+      "size": 147879,
+      "sha256": "5796c4d39c33c2cee300c3a20cf1d88648bc5649676f38482723c365b4861b07"
+    },
+    "public/module2/module2_activities/fillups/fillup_q1.png": {
+      "size": 1743462,
+      "sha256": "9ced656f444af16c9a801af63c3fc806761c843dc3b5fac1cd6a332ee0567aa4"
+    },
+    "public/module2/module2_activities/fillups/fillup_q2.png": {
+      "size": 1654234,
+      "sha256": "ce60953500a1e395eb7a448fcb6846952e5ca21c65564b7a94b41bc50fba1b93"
+    },
+    "public/module2/module2_activities/fillups/fillup_q3.png": {
+      "size": 2004612,
+      "sha256": "3d832ecfa1d3c6182634644545b479ef56207d2ba2759c9dba3e49243c2c4b98"
+    },
+    "public/module2/module2_activities/fillups/fillup_q4.png": {
+      "size": 1986054,
+      "sha256": "b27d75599d0c146fa5bc39caf8701a3c54ebba59b61292330060f93be726cb5a"
+    },
+    "public/module2/module2_activities/fillups/fillup_q5.png": {
+      "size": 2080782,
+      "sha256": "38a064fa46ae8bc69c562c35b1309a825df26c869dd2b80e6a2e75cc7c1eedd4"
+    },
+    "public/module2/module2_activities/fillups/fillup_q6.png": {
+      "size": 1921802,
+      "sha256": "04d789a1555102b24c53cb1135a2bbc183db1a9f4e110b7b7a6361821acb6b97"
+    },
+    "public/module2/module2_activities/sortingbucket/image 78.png": {
+      "size": 1549975,
+      "sha256": "69c1fb9b6f8a3d7e47abbfbbef9b105a5e6e59b01888c211e3a6edb9767c9edf"
+    },
+    "public/module2/module2_activities/sortingbucket/image 86.png": {
+      "size": 710743,
+      "sha256": "c2fb323b5e563e6682c8e312466d7a4bd50afd87ccc40f7fb925f426ee65f43c"
+    },
+    "public/module2/module2_activities/sortingbucket/image 87.png": {
+      "size": 880761,
+      "sha256": "0ad7ddfb2bed9ec73c756ff37f0dc2daea1a5a6bf9d730ddc3fb5ebcadbed76e"
+    },
+    "public/module2/module2_activities/sortingbucket/image 88.png": {
+      "size": 1032236,
+      "sha256": "1657a8ea6a0bc441f73f74af4343b4d52bde48c49b6186b27f6db3c059fb2392"
+    },
+    "public/module2/module2_activities/sortingbucket/image 89.png": {
+      "size": 1071641,
+      "sha256": "87a716b2f02236e9bab7a70a38d309ed768ef2de92f22ebb3f5967c1691ce9c5"
+    },
+    "public/module2/module2_activities/sortingbucket/image 90.png": {
+      "size": 1522484,
+      "sha256": "b484c5722919043e7e0e17ff498556ff904f0bb01ac588461b2796f34df44130"
+    },
+    "public/module2/module2_activities/sortingbucket/image 91.png": {
+      "size": 1793339,
+      "sha256": "248f9e86bda8bf9bbb43f4dae41921a3f2bab54602fbda9e030d8e88ad2202d4"
+    },
+    "public/module2/module2_activities/sortingbucket/image 92.png": {
+      "size": 1629310,
+      "sha256": "30f91d938d1b5201174f4e7f47c2379112ee908fbb6144b2557740baaefe45ac"
+    },
+    "public/module2/module2_activities/sortingbucket/image 93.png": {
+      "size": 1514397,
+      "sha256": "aeb53a60c560163498c86357f4e076f90a97f88c7dee6fc3a05817c90c33130c"
+    },
+    "public/module2/module2_activities/sortingbucket/image 94.png": {
+      "size": 2065532,
+      "sha256": "edbaf2477641313f0cd5dc0a91efd48b3e86c3938f3bea8cec2afdd1998e6710"
+    },
+    "public/module2/module2_activities/yesno/yesno_Q1.png": {
+      "size": 2146476,
+      "sha256": "21e6c72612a5d5f51f781490348623ae3610a14eb520c148ab43445096c35624"
+    },
+    "public/module2/module2_activities/yesno/yesno_Q10.png": {
+      "size": 1707259,
+      "sha256": "9e4e7b817625e34e1f489f5b5f560fdb38b366677b121c35a0c35b9c3d430a88"
+    },
+    "public/module2/module2_activities/yesno/yesno_Q2.png": {
+      "size": 1682440,
+      "sha256": "eae8392a028dc49ed769d9c7d1e988afffc5ce9cdb53e1c5c8a7f9cdb5b50367"
+    },
+    "public/module2/module2_activities/yesno/yesno_Q3.png": {
+      "size": 1630511,
+      "sha256": "9002d07d8afa32a96b35a73b799dbc13092f13927e655a3b6a2836bdcf4828f7"
+    },
+    "public/module2/module2_activities/yesno/yesno_Q4.png": {
+      "size": 1721114,
+      "sha256": "53eb9dfc8a0fcd3e2558dba41e2a53abdcdc8390c765148cd718cede87c6c472"
+    },
+    "public/module2/module2_activities/yesno/yesno_Q5.png": {
+      "size": 1781692,
+      "sha256": "813ad95e55415d44be2734d7a657adde78fd26de87dcb662f1995777f6b36dec"
+    },
+    "public/module2/module2_activities/yesno/yesno_Q6.png": {
+      "size": 2239077,
+      "sha256": "4cc199e67d89fba62b7a9061255fbdccf70b7bf567d9f61344b20769dd318f33"
+    },
+    "public/module2/module2_activities/yesno/yesno_Q7.png": {
+      "size": 1966072,
+      "sha256": "330833f9b11052a39fed4e63bfcb140ff6629206886a840dcaebc7f447c699e4"
+    },
+    "public/module2/module2_activities/yesno/yesno_Q8.png": {
+      "size": 1738348,
+      "sha256": "53bb1227fdc46e7443cb3c12c2ebd3f710f98de7a094bc6f417900a0599aac82"
+    },
+    "public/module2/module2_activities/yesno/yesno_Q9.png": {
+      "size": 2094347,
+      "sha256": "7ab072c0f4b7617fe141c3104ed741288827babe3cfd7e50206c2e0ce66b9d1c"
+    },
+    "public/module2/neuronest-window-door-assets-final/door-hover.png": {
+      "size": 802804,
+      "sha256": "93897cf7ab1175667d4e686ab63042521c5db0163f515ec9e53a67303cfb05db"
+    },
+    "public/module2/neuronest-window-door-assets-final/door-normal.png": {
+      "size": 524293,
+      "sha256": "ce9b41ad7a6a42aa19e8a4717a1be69703d8a8b96aa91566db4471b3314d0670"
+    },
+    "public/module2/neuronest-window-door-assets-final/door-selected.png": {
+      "size": 838503,
+      "sha256": "7280db7d5239d5dddb186a3f11fe0c4de840b448b591d5f4a38662cfe9567c0e"
+    },
+    "public/module2/neuronest-window-door-assets-final/window-available-hover.png": {
+      "size": 918574,
+      "sha256": "eb99507322d84a77e041f52d672c5d6c9d33e27a3202990d786c855cdbd31c21"
+    },
+    "public/module2/neuronest-window-door-assets-final/window-available-normal.png": {
+      "size": 645338,
+      "sha256": "38209e7df6d68fbc9ec423e4daff8ddf33e3c1ce2f9b521305f74713345afc03"
+    },
+    "public/module2/neuronest-window-door-assets-final/window-available-selected.png": {
+      "size": 1033120,
+      "sha256": "1881f250c94f96a3f58c48309d123262860c7d157d6bc3a85865b0cfdd245062"
+    },
+    "public/module2/neuronest-window-door-assets-final/window-completed-hover.png": {
+      "size": 968748,
+      "sha256": "766f5023123206d40a98c2c4b4e86cf2e541fb64b7cf46a398091e3bb2a6aa49"
+    },
+    "public/module2/neuronest-window-door-assets-final/window-completed-normal.png": {
+      "size": 743928,
+      "sha256": "1ecdd319a126d513e7b54b80dcc8c076a900eedb3ab725c599ed4a13e2b237be"
+    },
+    "public/module2/neuronest-window-door-assets-final/window-completed-selected.png": {
+      "size": 1182080,
+      "sha256": "72d839ea08d7d4a9f3f3f7d49b16407ccd764ef46d6712e9b3f65b028b4f4eb5"
+    },
+    "public/module2/neuronest-window-door-assets-final/window-locked-normal.png": {
+      "size": 723849,
+      "sha256": "22eb4c8ad27abdd8a985e091b558f50468ccd6e1f52028c9abc328155de0bb63"
+    },
+    "public/module2/pencil-and-bucket-badges/fill-in-the-blanks-v3.png": {
+      "size": 1241307,
+      "sha256": "bebefdcc9da3320cee101f81caa232695ad0a137b38a5d273b1ac142b11da491"
+    },
+    "public/module2/pencil-and-bucket-badges/sorting-buckets-v2.png": {
+      "size": 1492601,
+      "sha256": "195c55989731b3499ceec99959b8acb3324d8c9d6455482470b1e654967b5028"
+    },
+    "public/neuronest-icons/emotions-module/close.png": {
+      "size": 803575,
+      "sha256": "6f7d074fb09e6a33e0776fadf0127b9aa7dc248513c4a455041fd4adf22bd934"
+    },
+    "public/neuronest-icons/emotions-module/complete.png": {
+      "size": 901530,
+      "sha256": "de029e84f570db3537cce3b7ced02cf71f1b7b99c388432257e4fad9b9e71c4f"
+    },
+    "public/neuronest-icons/emotions-module/home.png": {
+      "size": 794861,
+      "sha256": "7864af82b7ac6a50f441e7d005a53bbd8bbb751202100dd6e21e9fb6ec83c5dc"
+    },
+    "public/neuronest-icons/emotions-module/left.png": {
+      "size": 792848,
+      "sha256": "2cecf82c87d549e2216af59283859561d0143ac3bb900d71278d08289fbb52e1"
+    },
+    "public/neuronest-icons/emotions-module/right.png": {
+      "size": 844877,
+      "sha256": "635f19b4610eb415061a0ddffcd038fba67dcfad30661721289ae66ca277cbc8"
+    },
+    "public/neuronest-icons/emotions-module/sound.png": {
+      "size": 794270,
+      "sha256": "e0cf83e2ec58befdb62068f0f29316fc2d9db7b81812679bba4149095d1b6172"
+    },
+    "public/assets/manners-gift-intro.png": {
+      "size": 1832351,
+      "sha256": "9e7847f5a8badec732aa04c6f9d7dd5cbcfff8c243f8c7bd7bf0d410dc77a19d"
+    }
+  }
+}

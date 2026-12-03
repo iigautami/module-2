@@ -1,0 +1,68 @@
+/* Use the slide controls' dimensions on the lesson picker too. Desktop values
+   refer to the same 1672 / 941 frame, excluding its 2px border on each side.
+   Portrait controls are 64px, matching the source aspect-ratio breakpoint. */
+.m2-lesson-select {
+  --m2-selection-image-radius: 3.5vw;
+  --m2-selection-padding: clamp(16px, 1.4vw, 24px);
+  --m2-selection-inset: calc(var(--m2-selection-padding) + 5px);
+  --m2-selection-radius: calc(var(--m2-selection-image-radius) + var(--m2-selection-inset));
+}
+.m2-lesson-select .m2-header .lesson-round-button {
+  position: relative; inset: auto; grid-row: 1;
+  width: calc(min(7.1vw, 12.6155dvh) - .284px); height: calc(min(7.1vw, 12.6155dvh) - .284px);
+  min-width: 0; min-height: 0; flex-shrink: 0;
+}
+.m2-lesson-select .m2-header { padding: 12px; }
+.m2-lesson-select .m2-selector-panel {
+  width: min(1440px, 96%); margin: clamp(20px, 3dvh, 40px) auto 0; padding: 0 0 24px;
+}
+.m2-lesson-select .m2-section-grid { gap: clamp(20px, 2vw, 36px); margin-bottom: 24px; }
+.m2-lesson-select .m2-section-card {
+  padding: var(--m2-selection-padding); gap: 16px;
+  border-radius: var(--m2-selection-radius);
+}
+.m2-lesson-select .m2-section-card strong { font-size: clamp(23px, 2.5vw, 36px); line-height: 1.2; }
+.m2-lesson-select .m2-section-card span { font-size: clamp(16px, 1.25vw, 20px); }
+.m2-lesson-select .m2-section-illustration {
+  --m2-image-radius: var(--m2-selection-image-radius);
+  position: relative; width: 100%; height: auto; aspect-ratio: 8 / 5; flex: none;
+}
+/* The supplied PNGs have unequal transparent margins and pre-rounded edges.
+   Fit the visible artwork into matching viewports, without editing the files
+   or changing their proportions. Inner radius = outer radius - the inset. */
+.m2-lesson-select .m2-section-illustration > img {
+  position: absolute; max-width: none; max-height: none; border-radius: 0; object-fit: fill;
+}
+.m2-lesson-select .m2-section-illustration.is-classroom > img {
+  width: calc(100% * 1496 / 1390); height: calc(100% * 1051 / 868.75);
+  left: calc(-100% * 50 / 1390); top: calc(-100% * 89 / 868.75);
+}
+.m2-lesson-select .m2-section-illustration.is-social > img {
+  width: calc(100% * 1536 / 1370); height: calc(100% * 1024 / 856.25);
+  left: calc(-100% * 83 / 1370); top: calc(-100% * 90 / 856.25);
+}
+.m2-selector-start.lesson-nav {
+  position: relative; inset: auto; display: inline-flex;
+  height: calc(min(5.0652vw, 9dvh) - .36px); min-height: 0; min-width: calc(min(22vw, 39.0903dvh) - .88px);
+  padding: 0 2.5vw; gap: 1.5vw; font-size: clamp(23px, 2.5vw, 42px);
+}
+@media (max-aspect-ratio: 6/5) {
+  .m2-lesson-select { --m2-selection-image-radius: 24px; --m2-selection-padding: 16px; }
+  .m2-lesson-select .m2-header .lesson-round-button { width: 64px; height: 64px; }
+  .m2-selector-start.lesson-nav { height: 64px; padding: 0 22px; gap: 12px; font-size: clamp(22px, 3.3vw, 32px); }
+}
+@media (max-aspect-ratio: 6/5) {
+  .m2-lesson-select .m2-selector-panel { width: min(680px, 96%); margin-top: 20px; }
+  .m2-lesson-select .m2-section-grid { grid-template-columns: 1fr; gap: 20px; }
+  .m2-lesson-select .m2-section-card { gap: 12px; }
+}
+@media (max-width: 430px) {
+  .m2-lesson-select .m2-header { column-gap: 8px; padding: 8px; }
+  .m2-lesson-select .m2-header .m2-brand-group { gap: 6px; }
+  .m2-lesson-select .m2-header .m2-brand { font-size: 16px; letter-spacing: -1px; }
+  .m2-lesson-select .m2-header .m2-module { font-size: 15px; padding-left: 6px; }
+  .m2-lesson-select .m2-section-card strong { font-size: 23px; }
+}
+@media (max-width: 360px) {
+  .m2-lesson-select .m2-header .m2-module { display: none; }
+}

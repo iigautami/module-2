@@ -1,0 +1,131 @@
+/* Module 1 composition with Module 2's warm palette and supplied artwork. */
+.m2-overview .m2-building { filter: none; }
+/* A Back control, module/activity names and the progress capsule share one bar. */
+.m2-header { display: flex; align-items: center; gap: clamp(12px, 1.7vw, 26px); padding: 12px; border-radius: 24px; background: #fff9e8; }
+.m2-header--standard { min-height: clamp(64px, 8vh, 84px); padding: 6px clamp(10px, 1.5vw, 22px); }
+
+.m2-brand-group { display: flex; align-items: center; gap: clamp(12px, 1.7vw, 26px); min-width: 0; }
+
+.m2-header .m2-brand { font-size: clamp(20px, 2.3vw, 34px); }
+
+.m2-header .m2-module { font-size: clamp(18px, 2.1vw, 30px); }
+
+.m2-header .m2-heading { min-width: 0; margin: 0; order: initial; flex-basis: auto; }
+
+.m2-header--standard { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; }
+
+.m2-header--standard .m2-back-button { grid-column: 1; grid-row: 1; }
+
+.m2-header--standard .m2-brand-group { grid-column: 2; grid-row: 1; }
+
+.m2-header--standard .m2-speaker { grid-column: 3; grid-row: 1; }
+
+.m2-header--standard .m2-heading { grid-column: 1 / -1; grid-row: 2; }
+
+.m2-header .m2-speaker { margin: 0 0 0 auto; }
+
+.m2-header .m2-progress { margin: 0 0 0 auto; order: initial; flex-basis: auto; }
+
+.m2-page .game-button:focus-visible { outline: 3px solid #a77a32; outline-offset: 4px; box-shadow: 0 6px 12px rgb(95 74 38 / 15%); }
+
+.m2-description strong { min-width: 0; }
+/* Lesson slides follow the reference's corner controls, centred counter and inset stage. */
+
+/* Choice feedback is a colour/lift treatment, without added ticks or crosses. */
+.m2-word, .m2-sort-card, .m2-section-card { transition: transform 140ms ease, border-color 140ms ease, box-shadow 140ms ease, background 140ms ease; }
+@media (hover: hover) {
+
+.m2-word:hover:not(:disabled), .m2-section-card:hover { transform: translateY(-3px); border-color: #d2ab5e; box-shadow: 0 7px 16px rgb(95 74 38 / 18%); }
+
+.m2-sort-card:not(.placed):hover { transform: translateY(-3px); border-color: #d2ab5e; background: #fffdf5; box-shadow: 0 5px 12px rgb(95 74 38 / 10%); }
+}
+
+.m2-word:focus-visible, .m2-sort-card:focus-within { outline: 3px solid #c69c46; outline-offset: 3px; }
+
+.m2-answer-slot { min-width: 0; }
+
+.m2-answer-slot.good, .m2-answer-slot.bad { box-shadow: none; }
+
+.m2-yesno-scene.good { outline: 3px solid #68ad70; outline-offset: 3px; }
+
+.m2-yesno-scene.bad { outline: 3px solid #d17b70; outline-offset: 3px; }
+
+.m2-description { justify-content: center; text-align: center; }
+
+.m2-yesno-buttons .game-button { transition: background 140ms ease, box-shadow 140ms ease, transform 140ms ease; }
+@media (hover: hover) {
+
+.m2-yesno-buttons .game-button:hover:not(:disabled) { transform: translateY(-2px); } }
+/* Six native illustrations and compact buckets, without nested heavy card rims. */
+.m2-buckets { height: clamp(115px, 18dvh, 175px); gap: clamp(30px, 6vw, 90px); }
+
+.m2-bucket { width: min(30%, 235px); }
+
+.m2-bucket-label { bottom: 0; padding: 3px 10px; font-size: clamp(16px, 1.6vw, 22px); }
+
+.m2-sort-tray { width: min(100%, 1100px); margin: 0 auto; padding: 0; gap: 16px; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: repeat(2, minmax(0, 1fr)); background: transparent; border: 0; min-height: 0; }
+
+.m2-sort-card { --m2-image-radius: 18px; display: flex; padding: 8px; border: 1px solid transparent; border-radius: 24px; background: rgb(255 255 255 / 55%); box-shadow: none; overflow: visible; }
+
+.m2-sort-card.selected { outline: 3px solid #d2ab5e; outline-offset: 1px; background: #fffaf0; }
+
+.m2-sort-picture { border-radius: 18px; min-height: 0; }
+
+.m2-sort-caption { font-size: clamp(15px, 1.35vw, 20px); min-height: 34px; }
+
+.m2-sort-card.placed { opacity: .4; }
+
+.m2-sort-card.placed .m2-sort-picture .m2-artwork { opacity: 1; }
+
+.m2-fill-layout { gap: 24px; padding: 0; }
+
+.m2-fill-illustration, .m2-yesno-scene { --m2-image-radius: 36px; }
+
+.m2-fill-illustration > img, .m2-yesno-scene img { border-radius: var(--m2-image-radius); }
+
+@media (max-width: 900px), (max-aspect-ratio: 6/5) {
+
+.m2-fill-illustration, .m2-yesno-scene { --m2-image-radius: 24px; }
+
+.m2-sort-tray { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: repeat(3, minmax(0, 1fr)); min-height: 480px; flex: 1; }
+
+.m2-sort-picture { min-height: 100px; }
+
+.m2-buckets { height: clamp(115px, 17dvh, 155px); }
+
+.m2-sort-card { padding: 6px; border-radius: 20px; }
+}
+@media (max-width: 600px) {
+
+.m2-header:not(.m2-header--activity):not(.m2-header--lesson) { flex-wrap: wrap; }
+
+.m2-header--standard .m2-heading { flex-basis: 100%; order: 5; }
+
+.m2-header--standard .m2-brand { font-size: 19px; }
+
+.m2-header--standard .m2-module { font-size: 17px; padding-left: 8px; }
+
+.m2-header--standard .m2-brand-group { gap: 8px; }
+
+
+.m2-header--standard { gap: 10px; padding: 10px; }
+
+.m2-header--standard .m2-speaker { width: 48px; height: 48px; }
+
+.m2-header--standard .m2-home-button { width: 48px; height: 48px; }
+
+}
+@media (max-width: 360px) {
+
+.m2-header--standard .m2-brand { font-size: 16px; }
+
+.m2-header--standard .m2-module { font-size: 15px; }
+
+.m2-header--standard .m2-brand-group { gap: 5px; } }
+@media (orientation: landscape) and (max-height: 600px) {
+
+.m2-sort-tray { min-height: 350px; }
+}
+@media (prefers-reduced-motion: reduce) {
+
+.m2-word, .m2-sort-card, .m2-section-card, .m2-yesno-buttons .game-button { transition: none; transform: none !important; } }

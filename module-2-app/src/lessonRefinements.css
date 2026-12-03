@@ -1,0 +1,566 @@
+/* Nunito needs a heavier counter weight to match the reference's display
+   font. The counter's size and position still come from Module 1. */
+.m2-lesson-page,
+.m2-lesson-page .game-button,
+.m2-lesson-page .lesson-counter,
+.m2-lesson-copy h1 { font-family: "Nunito", sans-serif; }
+.m2-lesson-controls .lesson-counter { top: 6.2%; font-weight: 900; }
+.m2-lesson-frame { border: 0; background: transparent; box-shadow: none; }
+.m2-lesson-frame::before { content: none; }
+.m2-lesson-card { border: 0; background: rgb(255 255 255 / 90%); border-radius: 30px; padding: clamp(14px, 2vw, 28px); }
+.m2-lesson-copy { background: transparent; }
+.m2-lesson-card.lesson-main { left: 3.5%; right: 3.5%; grid-template-columns: 59% 39%; gap: 2%; }
+.m2-lesson-copy h1 { white-space: normal; font-size: clamp(28px, 2.9vw, 50px); line-height: 1.15; text-wrap: pretty; }
+.m2-lesson-copy h1 .m2-lesson-not,
+.m2-lesson-copy h1 .m2-lesson-polite-word { display: inline; }
+.m2-lesson-copy h1 .m2-lesson-not { color: #e53935; }
+.m2-lesson-copy h1 .m2-lesson-polite-word { color: #209b48; }
+.m2-lesson-controls .lesson-round-button { width: 5.4%; }
+.m2-header--standard .m2-home-button, .m2-header--standard .m2-speaker { width: clamp(40px, 3.6vw, 52px); height: clamp(40px, 3.6vw, 52px); }
+.m2-completion-header .module-home { width: clamp(42px, 3.6vw, 52px); height: clamp(42px, 3.6vw, 52px); flex-basis: clamp(42px, 3.6vw, 52px); }
+.m2-overview .module-overview-home { width: clamp(42px, 3.6vw, 52px); height: clamp(42px, 3.6vw, 52px); }
+.m2-overview-card-speaker { width: 38px; height: 38px; min-width: 38px; min-height: 38px; }
+.m2-lesson-image > .m2-slide-art { display: block; width: 100%; height: 100%; flex: none; border-radius: 0; }
+
+/* Keep the illustration and caption together inside the fixed portrait card.
+   The image may shrink on short screens while its complete scene stays visible. */
+@media (max-aspect-ratio: 6/5) {
+  .m2-lesson-controls .lesson-counter { top: 4.5%; }
+  .m2-lesson-controls .lesson-round-button { width: clamp(44px, 12vw, 58px); }
+  .m2-lesson-card.lesson-main { display: flex; flex-direction: column; justify-content: center; align-items: center; }
+  .m2-lesson-card .m2-lesson-image { flex: 0 1 auto; width: 100%; height: auto; aspect-ratio: var(--m2-slide-aspect); }
+  .m2-lesson-card .m2-lesson-copy { flex: 0 0 auto; width: 100%; height: auto; }
+}
+@media (max-width: 360px) and (max-aspect-ratio: 6/5) {
+  .m2-lesson-nav > .lesson-nav { width: calc(44% - 6px); min-width: 0; padding: 0 10px; gap: 6px; font-size: 18px; }
+}
+
+/* Results fit their contents; no stretched panel or auto-margin spacer. */
+.m2-result.completion-page { height: auto; min-height: 100dvh; }
+.m2-result .completion-panel { flex: 0 0 auto; margin: clamp(20px, 4dvh, 44px) auto; }
+.m2-result .completion-actions { margin-top: clamp(18px, 3dvh, 32px); }
+.m2-result .completion-stars { flex: 0 0 auto; }
+.m2-result .completion-actions > .game-button { min-height: 64px; }
+
+/* One lightly outlined tile, with an independently rounded caption. */
+.m2-sort-page .m2-sort-tray {
+  --m2-sort-tile-width: clamp(160px, calc((100dvh - 440px) * .4), 280px);
+  width: min(100%, calc(var(--m2-sort-tile-width) * 3 + 32px));
+  flex: 0 0 auto; min-height: 0; grid-template-rows: repeat(2, auto); gap: 16px;
+}
+.m2-sort-page .m2-sort-card {
+  padding: 0; border: 2px solid #dec78f; border-radius: 20px; background: transparent;
+  box-shadow: none; overflow: hidden; aspect-ratio: 4 / 5;
+}
+.m2-sort-page .m2-sort-picture {
+  position: relative; display: flex; flex-direction: column; width: 100%; height: 100%;
+  min-height: 0; padding: 0; border: 0; border-radius: 18px; background: transparent;
+}
+.m2-sort-page .m2-sort-picture > .m2-artwork {
+  position: relative; inset: auto; flex: 1; width: 100%; height: 0;
+  min-height: 0; border-radius: 0;
+}
+.m2-sort-page .m2-sort-picture .m2-artwork > img {
+  width: 100%; height: 100%; max-width: none; max-height: none;
+  object-fit: cover; border-radius: 0;
+}
+.m2-sort-page .m2-sort-caption {
+  display: flex; align-items: center; justify-content: center; flex: 0 0 auto;
+  width: calc(100% - 12px); min-height: 3em; margin: 6px; padding: 8px 10px; border: 0; border-radius: 14px;
+  background: #fffaf0; font-size: clamp(15px, 1.25vw, 20px); line-height: 1.25;
+  font-weight: 900; text-align: center; cursor: inherit;
+}
+.m2-sort-page .m2-sort-card.selected { outline: 3px solid #bc8d2f; outline-offset: 3px; }
+.m2-sort-page .m2-sort-card:focus-within { outline: 3px solid #bc8d2f; outline-offset: 3px; }
+@media (hover: hover) {
+  .m2-sort-page:not(.m2-dragging) .m2-sort-card:not(.placed):hover { background: transparent; box-shadow: 0 5px 12px rgb(95 74 38 / 12%); }
+}
+.m2-sort-page .m2-bucket { width: min(42%, 235px); display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.m2-sort-page .m2-bucket-label { position: static; transform: none; flex: 0 0 auto; padding: 4px 8px; border-radius: 10px; font-size: clamp(14px, 1.6vw, 22px); }
+.m2-sort-page .m2-bucket picture { flex: 1; min-height: 0; width: 100%; }
+
+/* Do not inherit Module 1's purple hover rim, including during feedback. */
+.character-option.m2-word:hover:disabled { border-color: rgb(255 255 255 / 78%); transform: none; }
+.character-option.m2-word:hover:not(:disabled), .character-option.m2-word.is-selected { border-color: #d2ab5e; }
+.m2-dragging .character-option.m2-word:not(.is-dragging) { border-color: rgb(255 255 255 / 78%); transform: none; box-shadow: var(--m2-card-shadow); }
+.m2-dragging .character-option.m2-word.is-dragging { border-color: #d2ab5e; opacity: .55; transform: none; cursor: grabbing; }
+.m2-dragging .m2-sort-card { transform: none; background: transparent; box-shadow: none; }
+.m2-dragging .m2-sort-card:not(.selected) { border-color: #dec78f; }
+
+/* A generous visible target for pointer and touch drops. */
+.m2-fill-page .m2-answer-row { min-height: clamp(112px, 14dvh, 168px); }
+.m2-fill-page .m2-answer-slot { min-height: inherit; }
+.m2-fill-page .m2-next-arrow { align-self: center; }
+
+/* Compact activity chrome leaves the question area inside the app viewport. */
+.m2-activity-header {
+  height: clamp(68px, 8vh, 86px); min-height: 68px; padding: 7px clamp(14px, 2vw, 32px);
+  gap: clamp(8px, 1.1vw, 18px); border-radius: 0 0 26px 26px;
+}
+.m2-activity-tools { display: flex; align-items: center; gap: clamp(5px, .55vw, 10px); flex: 0 0 auto; }
+.m2-activity-header .module-home, .m2-activity-home { width: clamp(40px, 3.6vw, 50px); height: clamp(40px, 3.6vw, 50px); flex: 0 0 auto; }
+.m2-activity-home .game-button__icon { width: 45%; height: 45%; }
+.m2-activity-badge { display: block; width: clamp(32px, 3vw, 42px); height: clamp(32px, 3vw, 42px); object-fit: contain; flex: 0 0 auto; }
+.m2-activity-header .module-brand, .m2-activity-header .module-name { padding-right: clamp(10px, 1.35vw, 24px); font-size: clamp(19px, 2vw, 32px); }
+.m2-activity-header .module-progress { min-width: 0; padding: 7px 14px; gap: clamp(8px, 1vw, 16px); font-size: clamp(16px, 1.5vw, 24px); }
+.m2-activity-header .progress-dots { gap: clamp(3px, .45vw, 8px); }
+.m2-activity-header .progress-dots span { width: clamp(12px, 1.45vw, 22px); height: clamp(12px, 1.45vw, 22px); }
+.m2-activity-content { display: flex; flex: 1 1 0; min-height: 0; flex-direction: column; overflow: hidden; padding: clamp(10px, 1.8vh, 20px) clamp(22px, 4vw, 64px) clamp(12px, 1.8vh, 20px); }
+.m2-activity-content .module-prompt { min-height: clamp(64px, 8vh, 88px); margin: 0 0 clamp(10px, 1.7vh, 18px); padding: 8px clamp(14px, 1.6vw, 24px); gap: clamp(12px, 1.5vw, 24px); font-size: clamp(20px, 2.5vw, 40px); }
+.m2-activity-content .prompt-speaker { width: clamp(42px, 4.2vw, 60px); height: clamp(42px, 4.2vw, 60px); flex-basis: clamp(42px, 4.2vw, 60px); }
+
+/* Choice tiles occupy the space beside the scene; the answer target stays compact. */
+.m2-fill-layout { grid-template-columns: minmax(270px, 34%) minmax(0, 1fr); padding: 0; gap: clamp(18px, 3vw, 48px); }
+.m2-words { grid-template-rows: repeat(3, minmax(0, 1fr)); gap: clamp(10px, 1.4vh, 16px); }
+.m2-word { min-height: 0; padding: 8px 10px; font-size: clamp(20px, 2.1vw, 32px); }
+.m2-fill-scene { flex: 1 1 auto; }
+.m2-fill-page .m2-answer-row { min-height: clamp(64px, 7.5vh, 84px); }
+.m2-fill-page .m2-answer-slot { min-height: 0; font-size: clamp(18px, 1.7vw, 26px); }
+.m2-fill-page .m2-next-arrow { width: clamp(54px, 5vw, 68px); height: clamp(54px, 5vw, 68px); }
+
+/* Keep the sorting set and larger drop buckets within one screen. */
+.m2-sort-page .m2-buckets { height: clamp(145px, 17vh, 185px); gap: clamp(36px, 7vw, 112px); }
+.m2-sort-page .m2-bucket { width: min(42%, 300px); }
+.m2-sort-page .m2-sort-tray { --m2-sort-tile-width: clamp(150px, calc((100dvh - 430px) * .32), 210px); }
+
+/* The Yes/No statement and illustration sit side by side in one panel. */
+.m2-yesno-page .m2-yesno-card { box-sizing: border-box; display: flex; flex: 1 1 0; min-height: 0; align-items: stretch; gap: clamp(14px, 2vw, 28px); margin-bottom: clamp(12px, 1.8vh, 20px); padding: clamp(10px, 1.5vw, 22px); border: 7px solid transparent; border-radius: 28px; background: rgb(255 255 255 / 90%); box-shadow: 0 5px 14px rgb(95 74 38 / 12%); transition: border-color 160ms ease, background-color 160ms ease; }
+.m2-yesno-page .m2-yesno-card.good { border-color: #46a958; background-color: #e6f5e3; }
+.m2-yesno-page .m2-yesno-card.bad { border-color: #df5a62; background-color: #fce8e6; }
+.m2-yesno-page .m2-yesno-scene { width: 62%; height: 100%; min-height: 0; flex: 0 0 62%; }
+.m2-yesno-page .m2-yesno-scene { border: 0; background: transparent; }
+.m2-yesno-page .m2-description { min-width: 0; min-height: 0; flex: 1; margin: 0; padding: clamp(14px, 2vw, 30px); border-radius: 24px; background: #fffefa; box-shadow: 0 4px 12px rgb(95 74 38 / 10%); font-size: clamp(22px, 2.4vw, 38px); line-height: 1.3; }
+.m2-yesno-page .m2-yesno-buttons { flex: 0 0 auto; gap: clamp(12px, 1.6vw, 24px); }
+.m2-yesno-page .m2-yesno-buttons .game-button { min-height: clamp(60px, 8vh, 88px); font-size: clamp(24px, 2.6vw, 38px); }
+.m2-yesno-page .m2-yesno-buttons { grid-template-columns: auto minmax(0, 1fr) minmax(0, 1fr) auto; align-items: stretch; }
+.m2-yesno-page .m2-yesno-buttons .m2-yesno-previous, .m2-yesno-page .m2-yesno-buttons .m2-yesno-next { width: clamp(44px, 4.4vw, 56px); height: clamp(44px, 4.4vw, 56px); min-height: clamp(44px, 4.4vw, 56px); align-self: end; }
+.m2-yesno-page .m2-yesno-previous .game-button__icon, .m2-yesno-page .m2-yesno-next .game-button__icon { width: 50%; height: 50%; }
+.m2-fill-page .m2-previous-arrow, .m2-sort-page .m2-sort-previous { width: clamp(44px, 4.2vw, 54px); height: clamp(44px, 4.2vw, 54px); flex: 0 0 auto; }
+.m2-sort-page .module-prompt { position: relative; }
+.m2-sort-page .m2-sort-previous { margin-left: auto; }
+.m2-sort-page .m2-activity-content { overflow: hidden; }
+.m2-placeholder-card { width: min(760px, 90%); margin: auto; padding: clamp(32px, 6vw, 72px); border-radius: 32px; background: rgb(255 255 255 / 90%); text-align: center; box-shadow: 0 10px 30px rgb(95 74 38 / 14%); }
+.m2-placeholder-card h1 { margin: 0 0 12px; font-size: clamp(30px, 4vw, 54px); color: #11135d; }
+.m2-placeholder-card p { margin: 0; font-size: clamp(18px, 2vw, 26px); color: #70522d; }
+
+@media (max-aspect-ratio: 6/5) {
+  .m2-activity-page { height: auto; min-height: 100dvh; overflow: visible; }
+  .m2-activity-header { flex-wrap: wrap; }
+  .m2-activity-content { flex: 0 0 auto; min-height: calc(100dvh - 76px); overflow: visible; }
+  .m2-activity-header .module-brand { display: none; }
+  .m2-activity-header .module-name { font-size: clamp(17px, 3vw, 22px); padding-right: 10px; }
+  .m2-activity-header .module-activity-name { flex: 1; font-size: clamp(16px, 2.8vw, 21px); }
+  .m2-activity-header .module-progress { margin-left: auto; }
+  .m2-fill-layout { display: flex; flex-direction: column; min-height: 0; }
+  .m2-fill-scene { order: -1; min-height: 0; }
+  .m2-fill-illustration { flex: none; height: clamp(240px, 42dvh, 480px); }
+  .m2-words { grid-template-rows: repeat(3, minmax(60px, auto)); }
+  .m2-word { min-height: 60px; }
+  .m2-yesno-page .m2-yesno-card { flex: 0 0 auto; min-height: 0; flex-direction: column; }
+  .m2-yesno-page .m2-yesno-scene { width: 100%; height: clamp(270px, 44dvh, 500px); flex: 0 0 auto; }
+  .m2-yesno-page .m2-description { min-height: 70px; flex: 0 0 auto; }
+  .m2-sort-page .m2-buckets { height: clamp(125px, 20dvh, 210px); }
+}
+@media (max-aspect-ratio: 6/5), (max-width: 900px) {
+  .m2-fill-page .m2-answer-row { min-height: clamp(96px, 12dvh, 128px); }
+}
+@media (max-aspect-ratio: 6/5), (max-width: 900px) {
+  .m2-sort-page .m2-sort-tray {
+    width: min(100%, 680px); grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: repeat(3, auto); min-height: 0; flex: 0 0 auto; gap: 14px;
+  }
+  .m2-sort-page .m2-sort-caption { font-size: clamp(14px, 2.4vw, 18px); padding: 8px; min-height: 3.5em; }
+}
+
+/* Keep lesson illustrations full bleed within the lesson card. */
+.m2-lesson-card.lesson-main { top: 14%; height: 68%; }
+
+/* Wider answer tiles fill the left column; the drop target stays compact. */
+.m2-fill-layout { grid-template-columns: minmax(0, 39%) minmax(0, 1fr); gap: clamp(14px, 2vw, 30px); }
+.m2-fill-page .m2-answer-row { width: 84%; align-self: center; }
+
+/* Three large pictures on either side of a centered, vertical bucket stack. */
+.m2-sort-layout { display: grid; flex: 1 1 0; min-height: 0; grid-template-columns: minmax(0, 1fr) minmax(220px, 25%) minmax(0, 1fr); align-items: stretch; gap: clamp(12px, 1.6vw, 24px); }
+.m2-sort-page .m2-sort-tray { display: grid; width: auto; min-width: 0; min-height: 0; flex: 1 1 0; grid-template-columns: minmax(0, 1fr); grid-template-rows: repeat(3, minmax(0, 1fr)); align-content: stretch; gap: clamp(8px, 1vh, 14px); margin: 0; padding: 0; }
+.m2-sort-page .m2-sort-card { min-height: 0; aspect-ratio: auto; }
+.m2-sort-page .m2-sort-picture { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(110px, .75fr); align-items: stretch; }
+.m2-sort-page .m2-sort-picture > .m2-artwork { position: relative; inset: auto; width: 100%; height: 100%; min-height: 0; }
+.m2-sort-page .m2-sort-picture .m2-artwork > img { object-fit: cover; }
+.m2-sort-page .m2-sort-caption { width: auto; min-height: 0; margin: 8px; padding: 8px; font-size: clamp(16px, 1.5vw, 24px); }
+.m2-sort-page .m2-buckets { width: 100%; height: auto; min-height: 0; flex-direction: column; gap: clamp(12px, 2vh, 24px); }
+.m2-sort-page .m2-bucket { width: 100%; min-height: 0; flex: 1 1 0; }
+
+.m2-yesno-page .m2-yesno-buttons .m2-answer-symbol { font-size: .9em; line-height: 1; }
+
+@media (max-aspect-ratio: 6/5) {
+  .m2-lesson-card.lesson-main { top: 16%; height: 64%; }
+  .m2-fill-layout { grid-template-columns: 1fr; }
+  .m2-fill-page .m2-answer-row { width: 92%; }
+  .m2-sort-page .m2-activity-content { overflow-y: auto; }
+  .m2-sort-layout { flex: 0 0 auto; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-rows: auto auto; grid-template-areas: "buckets buckets" "left right"; gap: 12px; }
+  .m2-sort-tray-left { grid-area: left; grid-template-rows: repeat(3, minmax(140px, auto)) !important; }
+  .m2-sort-tray-right { grid-area: right; grid-template-rows: repeat(3, minmax(140px, auto)) !important; }
+  .m2-sort-page .m2-buckets { grid-area: buckets; height: clamp(120px, 17dvh, 190px); flex-direction: row; gap: 16px; }
+  .m2-sort-page .m2-bucket { width: min(50%, 280px); }
+  .m2-sort-page .m2-sort-picture { grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 1fr) auto; }
+  .m2-sort-page .m2-sort-caption { font-size: clamp(14px, 2vw, 18px); }
+}
+
+/* Sorting Bucket: keep all six landscape tiles visible below a horizontal pair
+   of buckets. The card outline and rounded rectangle silhouette are preserved. */
+.m2-sort-page .m2-sort-layout {
+  display: flex;
+  flex: 1 1 0;
+  min-height: 0;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: clamp(8px, 1.2vh, 14px);
+}
+.m2-sort-page .m2-buckets {
+  display: flex;
+  flex: 0 0 clamp(112px, 15vh, 154px);
+  width: min(100%, 720px);
+  height: clamp(112px, 15vh, 154px);
+  flex-direction: row;
+  align-items: stretch;
+  justify-content: center;
+  gap: clamp(20px, 4vw, 56px);
+}
+.m2-sort-page .m2-bucket { width: min(50%, 280px); flex: 1 1 0; }
+.m2-sort-page .m2-sort-tray {
+  display: grid;
+  flex: 0 1 auto;
+  width: min(100%, 1200px, calc((100dvh - 300px) * 2.32));
+  min-height: 0;
+  aspect-ratio: 2.32 / 1;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-rows: repeat(2, minmax(0, 1fr));
+  align-content: center;
+  gap: clamp(8px, 1.1vw, 14px);
+  margin: 0;
+  padding: 0;
+}
+.m2-sort-page .m2-sort-card {
+  min-width: 0;
+  min-height: 0;
+  aspect-ratio: auto;
+}
+.m2-sort-page .m2-sort-picture {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: stretch;
+}
+.m2-sort-page .m2-sort-picture > .m2-artwork {
+  position: relative;
+  inset: auto;
+  flex: 1 1 auto;
+  width: 100%;
+  height: 0;
+  min-height: 0;
+}
+.m2-sort-page .m2-sort-picture .m2-artwork > img { object-fit: contain; }
+.m2-sort-page .m2-sort-caption {
+  flex: 0 0 auto;
+  width: calc(100% - 10px);
+  min-height: 2.35em;
+  margin: 5px;
+  padding: 5px 8px;
+  font-size: clamp(14px, 1.15vw, 19px);
+  line-height: 1.15;
+}
+
+@media (max-aspect-ratio: 6/5), (max-width: 900px) {
+  .m2-sort-page .m2-activity-content { overflow-y: auto; }
+  .m2-sort-page .m2-sort-layout { flex: 0 0 auto; }
+  .m2-sort-page .m2-buckets { flex-basis: clamp(112px, 17dvh, 170px); height: clamp(112px, 17dvh, 170px); }
+  .m2-sort-page .m2-sort-tray {
+    width: min(100%, 760px);
+    aspect-ratio: auto;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: repeat(3, minmax(150px, auto));
+  }
+}
+
+/* Final sorting geometry overrides keep buckets on the right in every mode. */
+.m2-sort-page .m2-sort-layout {
+  display: grid;
+  flex: 1 1 0;
+  min-height: 0;
+  grid-template-columns: minmax(0, 1fr) minmax(170px, 28%);
+  grid-template-areas: "options buckets";
+  align-items: stretch;
+  gap: clamp(10px, 1.8vw, 26px);
+}
+.m2-sort-page .m2-sort-trays { grid-area: options; display: grid; min-width: 0; min-height: 0; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(8px, 1vw, 14px); }
+.m2-sort-page .m2-sort-tray { display: grid; width: auto; min-width: 0; min-height: 0; flex: 1 1 auto; aspect-ratio: auto; grid-template-columns: minmax(0, 1fr); grid-template-rows: repeat(3, minmax(0, 1fr)); align-content: stretch; gap: clamp(7px, .9vh, 12px); overflow-y: auto; }
+.m2-sort-page .m2-buckets { grid-area: buckets; display: flex; flex-direction: column; width: 100%; height: auto; min-height: 0; flex: 1 1 auto; gap: clamp(8px, 1.4vh, 18px); }
+.m2-sort-page .m2-bucket { width: 100%; min-height: 0; flex: 1 1 0; }
+.m2-sort-page .m2-bucket picture { flex: 1 1 auto; min-height: 0; }
+.m2-sort-page .m2-bucket picture img { width: 100%; height: 100%; object-fit: contain; }
+
+/* Lesson slides follow the reference: inset framed artwork beside centered copy. */
+.m2-lesson-card.lesson-main {
+  top: 17%;
+  left: 11%;
+  right: 11%;
+  height: 64%;
+  grid-template-columns: 44% minmax(0, 1fr);
+  gap: 4%;
+  padding: clamp(14px, 1.8vw, 26px);
+}
+.m2-lesson-card .m2-lesson-image {
+  align-self: center;
+  width: 100%;
+  height: auto;
+  aspect-ratio: var(--m2-slide-aspect);
+  border: clamp(2px, .18vw, 3px) solid #d9c7bb;
+  border-radius: clamp(12px, 1.35vw, 22px);
+  background: #fffaf4;
+}
+.m2-lesson-card .m2-lesson-copy {
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+/* 30 Nov: lesson copy scale and edge-aligned, equal-width navigation. */
+.m2-lesson-copy h1 { font-size: clamp(30px, 3.25vw, 55px); line-height: 1.25; }
+.m2-lesson-nav {
+  position: absolute;
+  z-index: 12;
+  left: 3.5%;
+  bottom: 3.2%;
+  display: grid;
+  width: 93%;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(12px, 1.5vw, 24px);
+}
+.m2-lesson-nav > .lesson-nav {
+  position: relative;
+  inset: auto;
+  width: 100%;
+  min-width: 0;
+  height: clamp(64px, 8.2vh, 82px);
+  padding: 0 clamp(8px, 1.8vw, 28px);
+  gap: clamp(6px, 1vw, 16px);
+  font-size: clamp(21px, 2.5vw, 36px);
+}
+@media (max-aspect-ratio: 6/5) {
+  .m2-lesson-copy h1 { font-size: clamp(26px, 6vw, 42px); line-height: 1.2; }
+  .m2-lesson-nav { bottom: 3%; }
+  .m2-lesson-nav > .lesson-nav { height: 64px; }
+}
+@media (orientation: landscape) and (max-height: 600px) {
+  .m2-lesson-copy h1 { font-size: clamp(24px, 3.25vw, 36px); line-height: 1.18; }
+  .m2-lesson-nav { bottom: 2%; }
+  .m2-lesson-nav > .lesson-nav { height: clamp(52px, 13vh, 64px); font-size: clamp(20px, 2.5vw, 30px); }
+}
+
+/* Feedback stays visible and readable while also serving assistive technology. */
+.m2-feedback {
+  flex: 0 0 auto;
+  min-height: 1.4em;
+  margin: 0 0 clamp(4px, .7vh, 10px);
+  color: #735227;
+  font-size: clamp(17px, 1.8vw, 25px);
+  font-weight: 900;
+  line-height: 1.25;
+  text-align: center;
+}
+.m2-feedback.is-good { color: #26763c; }
+.m2-feedback.is-bad { color: #a33d32; }
+.m2-activity-page {
+  --m2-sort-good: #35c842;
+  --m2-sort-bad: #fa3028;
+}
+
+/* Show feedback in its own centered box above the unchanged answer target. */
+.m2-fill-page .m2-answer-row { position: relative; }
+.m2-fill-page .m2-answer-feedback {
+  position: absolute;
+  z-index: 2;
+  left: 50%;
+  top: -50%;
+  transform: translate(-50%, -50%);
+  width: max-content;
+  max-width: 90%;
+  padding: clamp(8px, .8vw, 12px) clamp(20px, 1.8vw, 30px);
+  border: 0;
+  border-radius: 999px;
+  color: #fff;
+  font-size: clamp(17px, 1.8vw, 26px);
+  font-weight: 900;
+  line-height: 1.15;
+  text-align: center;
+  box-shadow: 0 4px 12px rgb(54 40 27 / 18%);
+  animation: m2-feedback-pop 180ms ease-out both;
+}
+.m2-fill-page .m2-answer-feedback.is-good { background: var(--m2-sort-good); }
+.m2-fill-page .m2-answer-feedback.is-bad { background: var(--m2-sort-bad); }
+.m2-sort-page .m2-sort-feedback {
+  align-self: center;
+  display: flex;
+  flex: 0 0 clamp(44px, 6vh, 58px);
+  height: clamp(44px, 6vh, 58px);
+  min-height: 0;
+  width: max-content;
+  max-width: 90%;
+  box-sizing: border-box;
+  align-items: center;
+  justify-content: center;
+  margin: 0 0 clamp(4px, .7vh, 10px);
+  padding: clamp(8px, .8vw, 12px) clamp(20px, 1.8vw, 30px);
+  border-radius: 999px;
+  color: #fff;
+  font-size: clamp(17px, 1.8vw, 26px);
+  box-shadow: 0 4px 12px rgb(54 40 27 / 18%);
+}
+.m2-sort-page .m2-sort-feedback.is-empty {
+  visibility: hidden;
+  width: 0;
+  padding: 0;
+  box-shadow: none;
+}
+.m2-sort-page .m2-sort-feedback.is-good { background: var(--m2-sort-good); }
+.m2-sort-page .m2-sort-feedback.is-bad { background: var(--m2-sort-bad); }
+@keyframes m2-feedback-pop {
+  from { opacity: 0; scale: .9; }
+  to { opacity: 1; scale: 1; }
+}
+
+/* The Yes/No example places its encouragement immediately below the scene. */
+.m2-yesno-page .m2-yesno-feedback {
+  position: relative;
+  z-index: 2;
+  align-self: center;
+  width: max-content;
+  max-width: 90%;
+  box-sizing: border-box;
+  min-height: 0;
+  margin: clamp(-58px, -6vh, -40px) auto clamp(4px, .7vh, 10px);
+  padding: clamp(8px, .8vw, 12px) clamp(20px, 1.8vw, 30px);
+  border: 0;
+  border-radius: 999px;
+  color: #fff;
+  font-size: clamp(17px, 1.8vw, 26px);
+  line-height: 1.15;
+  box-shadow: 0 4px 12px rgb(54 40 27 / 18%);
+}
+.m2-yesno-page .m2-yesno-feedback.is-good { background: var(--m2-sort-good); }
+.m2-yesno-page .m2-yesno-feedback.is-bad { background: var(--m2-sort-bad); }
+
+@media (max-aspect-ratio: 6/5) {
+  .m2-yesno-page .m2-yesno-feedback { margin: clamp(-34px, -4vh, -22px) auto 8px; }
+}
+
+@media (max-aspect-ratio: 6/5) {
+  .m2-fill-page .m2-answer-feedback { top: -40%; }
+}
+
+/* Sorting keeps the choices left and both buckets stacked at the right edge. */
+.m2-sort-page .m2-sort-layout {
+  display: grid;
+  flex: 1 1 0;
+  min-height: 0;
+  grid-template-columns: minmax(0, 1fr) minmax(170px, 28%);
+  grid-template-areas: "options buckets";
+  align-items: stretch;
+  gap: clamp(10px, 1.8vw, 26px);
+}
+.m2-sort-page .m2-sort-trays {
+  grid-area: options;
+  display: grid;
+  min-width: 0;
+  min-height: 0;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(8px, 1vw, 14px);
+}
+.m2-sort-page .m2-sort-tray {
+  display: grid;
+  width: auto;
+  min-width: 0;
+  min-height: 0;
+  flex: 1 1 auto;
+  aspect-ratio: auto;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: repeat(3, minmax(0, 1fr));
+  align-content: stretch;
+  gap: clamp(7px, .9vh, 12px);
+  overflow-y: auto;
+}
+.m2-sort-page .m2-buckets {
+  grid-area: buckets;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: auto;
+  min-height: 0;
+  flex: 1 1 auto;
+  gap: clamp(8px, 1.4vh, 18px);
+}
+.m2-sort-page .m2-bucket {
+  width: 100%;
+  min-height: 0;
+  flex: 1 1 0;
+}
+.m2-sort-page .m2-bucket picture { flex: 1 1 auto; min-height: 0; }
+.m2-sort-page .m2-bucket picture img { width: 100%; height: 100%; object-fit: contain; }
+
+
+
+/* Larger targets and more prominent card illustrations; captions stay beside
+   the artwork without changing the rounded rectangle card silhouette. */
+.m2-sort-page .m2-buckets {
+  flex-basis: clamp(150px, 18vh, 190px);
+  width: min(100%, 860px);
+  height: clamp(150px, 18vh, 190px);
+  gap: clamp(28px, 5vw, 72px);
+}
+.m2-sort-page .m2-bucket { width: min(50%, 360px); }
+.m2-sort-page .m2-sort-picture {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, .85fr);
+  align-items: stretch;
+}
+.m2-sort-page .m2-sort-picture > .m2-artwork {
+  flex: none;
+  width: 100%;
+  height: 100%;
+}
+.m2-sort-page .m2-sort-caption {
+  width: auto;
+  min-width: 0;
+  min-height: 0;
+  margin: 6px;
+  padding: 8px;
+  font-size: clamp(16px, 1.45vw, 23px);
+}
+
+@media (max-aspect-ratio: 6/5), (max-width: 900px) {
+  .m2-sort-page .m2-buckets {
+    flex-basis: clamp(145px, 19dvh, 185px);
+    height: clamp(145px, 19dvh, 185px);
+  }
+  .m2-sort-page .m2-sort-picture {
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr);
+    grid-template-rows: minmax(0, 1fr);
+  }
+  .m2-sort-page .m2-sort-caption {
+    font-size: clamp(14px, 2vw, 19px);
+    line-height: 1.15;
+  }
+}
+
+
+/* Desktop sorting: choices on the left and vertically stacked buckets on the right. */
+.m2-sort-page .m2-sort-layout { display: grid; flex: 1 1 0; min-height: 0; grid-template-columns: minmax(0, 1fr) minmax(170px, 28%); grid-template-areas: "options buckets"; align-items: stretch; gap: clamp(10px, 1.8vw, 26px); }
+.m2-sort-page .m2-sort-trays { grid-area: options; display: grid; min-width: 0; min-height: 0; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(8px, 1vw, 14px); }
+.m2-sort-page .m2-sort-tray { display: grid; width: auto; min-width: 0; min-height: 0; flex: 1 1 auto; aspect-ratio: auto; grid-template-columns: minmax(0, 1fr); grid-template-rows: repeat(3, minmax(0, 1fr)); align-content: stretch; gap: clamp(7px, .9vh, 12px); overflow-y: auto; }
+.m2-sort-page .m2-buckets { grid-area: buckets; display: flex; flex-direction: column; width: 100%; height: auto; min-height: 0; flex: 1 1 auto; gap: clamp(8px, 1.4vh, 18px); }
+.m2-sort-page .m2-bucket { width: 100%; min-height: 0; flex: 1 1 0; }
+.m2-sort-page .m2-bucket picture { flex: 1 1 auto; min-height: 0; }
+.m2-sort-page .m2-bucket picture img { width: 100%; height: 100%; object-fit: contain; }
+.m2-yesno-page .m2-yesno-buttons { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+

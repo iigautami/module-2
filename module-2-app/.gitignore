@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.vite/
+.DS_Store
+reference/*.png
+reference/*audit.json
+reference/verification.json
+reference/handoff-verification.json
